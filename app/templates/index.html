@@ -77,13 +77,13 @@
         <li>FastAPI ejecuta en paralelo un chequeo HTTP a los cuatro endpoints.</li>
         <li>Se mide el tiempo de respuesta y se obtiene el código HTTP.</li>
         <li>La aplicación clasifica el resultado y muestra la evidencia del chequeo.</li>
-        <li>La versión del software se despliega automáticamente desde GitHub Actions hacia AWS.</li>
+        <li>CloudFormation publica la versión y CodePipeline ejecuta las pruebas del entorno en AWS.</li>
       </ol>
     </section>
 
     <footer>
       <div>
-        <strong>Stack:</strong> FastAPI · Docker · GitHub Actions · Amazon ECR · EC2 · CloudFormation
+        <strong>Stack:</strong> FastAPI · Lambda · API Gateway · CloudFormation · CodePipeline
       </div>
       <div class="footer-links">
         <a href="/api/services">API de monitoreo</a>

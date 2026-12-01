@@ -24,7 +24,25 @@ app = FastAPI(
         "Aplicación académica que comprueba la disponibilidad de servicios "
         "externos mediante solicitudes HTTP y demuestra un flujo DevOps CI/CD en AWS."
     ),
+    docs_url=None,
+    redoc_url=None,
+    openapi_url=None,
 )
+
+
+@app.middleware("http")
+async def security_headers(request, call_next):
+    response = await call_next(request)
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["X-Frame-Options"] = "DENY"
+    response.headers["Referrer-Policy"] = "no-referrer"
+    response.headers["Content-Security-Policy"] = (
+        "default-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'"
+    )
+    response.headers["Strict-Transport-Security"] = "max-age=31536000"
+    return response
+
+
 app.mount("/static", StaticFiles(directory=BASE_DIR / "static"), name="static")
 templates = Jinja2Templates(directory=BASE_DIR / "templates")
 
@@ -46,7 +64,7 @@ SERVICE_TARGETS = [
     },
     {
         "name": "AWS",
-        "description": "Proveedor Cloud donde se ejecuta el contenedor.",
+        "description": "Proveedor Cloud donde se ejecuta la aplicación serverless.",
         "url": "https://aws.amazon.com/",
     },
 ]

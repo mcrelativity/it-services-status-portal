@@ -34,7 +34,10 @@ with urlopen(f"{url}/health", timeout=15) as response:
     payload = json.load(response)
     assert payload == {"status": "ok", "version": release["version"]}, payload
     assert response.headers["X-Portal-Revision"] == release["revision"]
-print(f"T01 OK: /health confirma {release['version']} @ {release['revision']}")
+    assert response.headers["X-Frame-Options"] == "DENY"
+    assert response.headers["X-Content-Type-Options"] == "nosniff"
+    assert "frame-ancestors 'none'" in response.headers["Content-Security-Policy"]
+print(f"T01 OK: /health confirma {release['version']} @ {release['revision']} y cabeceras seguras")
 
 with urlopen(f"{url}/api/services", timeout=15) as response:
     payload = json.load(response)

@@ -61,6 +61,7 @@ Resources:
       FunctionName: !Ref Portal
       Action: lambda:InvokeFunction
       Principal: events.amazonaws.com
+      SourceAccount: !Ref AWS::AccountId
       SourceArn: !GetAtt ScheduledProbe.Arn
   Api:
     Type: AWS::ApiGatewayV2::Api
@@ -142,6 +143,12 @@ Resources:
       PolicyDocument:
         Version: '2012-10-17'
         Statement:
+          - Sid: RequireTLS
+            Effect: Deny
+            Principal: '*'
+            Action: 'sqs:*'
+            Resource: !GetAtt IncidentQueue.Arn
+            Condition: {Bool: {'aws:SecureTransport': 'false'}}
           - Effect: Allow
             Principal: {Service: sns.amazonaws.com}
             Action: sqs:SendMessage
