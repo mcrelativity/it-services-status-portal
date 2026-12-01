@@ -5,7 +5,7 @@ Verificación realizada el 1 de diciembre de 2026 en AWS us-east-1. Los JSON con
 | Criterio | Evidencia |
 |---|---|
 | 1. Identidades y mínimo privilegio | [E03 roles y políticas](E03-identidades-permisos.json) y [E05 AccessDenied desde CodeBuild](E05-codebuild.txt). |
-| 2. Credenciales y datos sensibles | [E04 cifrado y configuración](E04-proteccion-recursos.json) y [E05 escaneo S02](E05-codebuild.txt). |
+| 2. Credenciales y datos sensibles | [E04 cifrado y configuración](E04-proteccion-recursos.json), [E05 escaneo S02](E05-codebuild.txt) y [E10 revisión del código, historial y entregables](E10-revision-secretos.json). |
 | 3. Accesos restringidos | [E02 pruebas HTTPS y acceso anónimo a S3](E02-acceso-https.json) y [E04 rutas, TLS y URL Lambda](E04-proteccion-recursos.json). |
 | 4. Seguridad y estándares | Informe PDF y documento de controles en el repositorio, relacionados con AWS Well-Architected Security. |
 | 5. IaC reproducible | [E01 plan validado](E01-validacion-previa.json) y [E01 estados y eventos de despliegue](E01-despliegue.json). Código y comandos en GitHub. |
