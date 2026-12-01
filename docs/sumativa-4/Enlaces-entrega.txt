@@ -1,0 +1,19 @@
+Evaluación sumativa 4 de DevOps · Semana 17
+Emiliano Gómez · Ingeniería en Informática
+Profesor Roberto Fica Domke
+1 de diciembre de 2026
+
+Repositorio de código e instrucciones de despliegue
+https://github.com/mcrelativity/it-services-status-portal/tree/evaluacion/sumativa-4-s17
+
+Portal implementado en AWS
+https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com
+
+Video de demostración de esta sumativa, 3 minutos y 30 segundos
+Demostracion-Sumativa-4-S17.mp4 (incluido en el ZIP)
+https://github.com/mcrelativity/it-services-status-portal/blob/evaluacion/sumativa-4-s17/docs/sumativa-4/Demostracion-Sumativa-4-S17.mp4
+
+GitHub Actions verificado
+https://github.com/mcrelativity/it-services-status-portal/actions/runs/46720955400
+
+La carpeta Evidencias incluye un índice que relaciona los nueve criterios de la pauta con sus comprobaciones.

@@ -1,0 +1,296 @@
+{
+  "capturado_utc": "2026-12-01T19:03:07.083989+00:00",
+  "roles": {
+    "tile23-portal-RuntimeRole-eBqverknu2TW": {
+      "role": {
+        "Path": "/",
+        "RoleName": "tile23-portal-RuntimeRole-eBqverknu2TW",
+        "RoleId": "AROA3ZHOE5R7LANXCX3PP",
+        "Arn": "arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW",
+        "CreateDate": "2026-11-16T19:15:13+00:00",
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "lambda.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole"
+            }
+          ]
+        },
+        "Description": "",
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "TILE23-Evaluacion4"
+          }
+        ],
+        "RoleLastUsed": {
+          "LastUsedDate": "2026-12-01T18:54:41+00:00",
+          "Region": "us-east-1"
+        }
+      },
+      "inline": [
+        {
+          "RoleName": "tile23-portal-RuntimeRole-eBqverknu2TW",
+          "PolicyName": "WritePortalLogs",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Action": [
+                  "logs:CreateLogStream",
+                  "logs:PutLogEvents"
+                ],
+                "Resource": "arn:aws:logs:us-east-1:810100780158:log-group:/aws/lambda/tile23-portal:log-stream:*",
+                "Effect": "Allow"
+              }
+            ]
+          }
+        }
+      ],
+      "attached": {
+        "AttachedPolicies": []
+      }
+    },
+    "tile23-portal-ci-BuildRole-KxhwdPgF5MOW": {
+      "role": {
+        "Path": "/",
+        "RoleName": "tile23-portal-ci-BuildRole-KxhwdPgF5MOW",
+        "RoleId": "AROA3ZHOE5R7I72NI4EHM",
+        "Arn": "arn:aws:iam::810100780158:role/tile23-portal-ci-BuildRole-KxhwdPgF5MOW",
+        "CreateDate": "2026-11-16T19:16:53+00:00",
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "codebuild.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole",
+              "Condition": {
+                "StringEquals": {
+                  "aws:SourceAccount": "810100780158",
+                  "aws:SourceArn": "arn:aws:codebuild:us-east-1:810100780158:project/tile23-portal-ci"
+                }
+              }
+            }
+          ]
+        },
+        "Description": "",
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "TILE23-Evaluacion4"
+          }
+        ],
+        "RoleLastUsed": {
+          "LastUsedDate": "2026-11-16T19:28:06+00:00",
+          "Region": "us-east-1"
+        }
+      },
+      "inline": [
+        {
+          "RoleName": "tile23-portal-ci-BuildRole-KxhwdPgF5MOW",
+          "PolicyName": "Tests",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Action": [
+                  "logs:CreateLogStream",
+                  "logs:PutLogEvents"
+                ],
+                "Resource": "arn:aws:logs:us-east-1:810100780158:log-group:/aws/codebuild/tile23-portal-ci:log-stream:*",
+                "Effect": "Allow"
+              },
+              {
+                "Action": [
+                  "s3:GetObject",
+                  "s3:GetObjectVersion"
+                ],
+                "Resource": "arn:aws:s3:::tile23-portal-artefactos-bucket-jkapmppxxdsp/tile23-portal-ci/*",
+                "Effect": "Allow"
+              },
+              {
+                "Action": [
+                  "s3:GetBucketLocation",
+                  "s3:GetBucketAcl"
+                ],
+                "Resource": "arn:aws:s3:::tile23-portal-artefactos-bucket-jkapmppxxdsp",
+                "Effect": "Allow"
+              },
+              {
+                "Action": [
+                  "lambda:GetFunctionConfiguration",
+                  "lambda:ListFunctionUrlConfigs"
+                ],
+                "Resource": "arn:aws:lambda:us-east-1:810100780158:function:tile23-portal",
+                "Effect": "Allow"
+              },
+              {
+                "Action": "apigateway:GET",
+                "Resource": "arn:aws:apigateway:us-east-1::/apis/ha4ykpn74a/routes",
+                "Effect": "Allow"
+              }
+            ]
+          }
+        }
+      ],
+      "attached": {
+        "AttachedPolicies": []
+      }
+    },
+    "tile23-portal-ci-EventRole-QD8UX6WxDkB7": {
+      "role": {
+        "Path": "/",
+        "RoleName": "tile23-portal-ci-EventRole-QD8UX6WxDkB7",
+        "RoleId": "AROA3ZHOE5R7L25SOT4RZ",
+        "Arn": "arn:aws:iam::810100780158:role/tile23-portal-ci-EventRole-QD8UX6WxDkB7",
+        "CreateDate": "2026-11-16T19:17:34+00:00",
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "events.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole",
+              "Condition": {
+                "StringEquals": {
+                  "aws:SourceArn": "arn:aws:events:us-east-1:810100780158:rule/tile23-portal-ci-source",
+                  "aws:SourceAccount": "810100780158"
+                }
+              }
+            }
+          ]
+        },
+        "Description": "",
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "TILE23-Evaluacion4"
+          }
+        ],
+        "RoleLastUsed": {
+          "LastUsedDate": "2026-11-16T19:26:23+00:00",
+          "Region": "us-east-1"
+        }
+      },
+      "inline": [
+        {
+          "RoleName": "tile23-portal-ci-EventRole-QD8UX6WxDkB7",
+          "PolicyName": "StartPortalPipeline",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Action": "codepipeline:StartPipelineExecution",
+                "Resource": "arn:aws:codepipeline:us-east-1:810100780158:tile23-portal-ci",
+                "Effect": "Allow"
+              }
+            ]
+          }
+        }
+      ],
+      "attached": {
+        "AttachedPolicies": []
+      }
+    },
+    "tile23-portal-ci-PipelineRole-2xL9LNnliaLp": {
+      "role": {
+        "Path": "/",
+        "RoleName": "tile23-portal-ci-PipelineRole-2xL9LNnliaLp",
+        "RoleId": "AROA3ZHOE5R7F567UGZFK",
+        "Arn": "arn:aws:iam::810100780158:role/tile23-portal-ci-PipelineRole-2xL9LNnliaLp",
+        "CreateDate": "2026-11-16T19:17:13+00:00",
+        "AssumeRolePolicyDocument": {
+          "Version": "2012-10-17",
+          "Statement": [
+            {
+              "Effect": "Allow",
+              "Principal": {
+                "Service": "codepipeline.amazonaws.com"
+              },
+              "Action": "sts:AssumeRole"
+            }
+          ]
+        },
+        "Description": "",
+        "MaxSessionDuration": 3600,
+        "MaxSigninSessionDuration": 3600,
+        "Tags": [
+          {
+            "Key": "Project",
+            "Value": "TILE23-Evaluacion4"
+          }
+        ],
+        "RoleLastUsed": {
+          "LastUsedDate": "2026-11-16T19:28:08+00:00",
+          "Region": "us-east-1"
+        }
+      },
+      "inline": [
+        {
+          "RoleName": "tile23-portal-ci-PipelineRole-2xL9LNnliaLp",
+          "PolicyName": "Orchestrate",
+          "PolicyDocument": {
+            "Version": "2012-10-17",
+            "Statement": [
+              {
+                "Action": [
+                  "s3:GetBucketVersioning",
+                  "s3:GetBucketLocation",
+                  "s3:GetBucketAcl"
+                ],
+                "Resource": "arn:aws:s3:::tile23-portal-artefactos-bucket-jkapmppxxdsp",
+                "Effect": "Allow"
+              },
+              {
+                "Action": [
+                  "s3:GetObject",
+                  "s3:GetObjectVersion",
+                  "s3:GetObjectTagging",
+                  "s3:GetObjectVersionTagging"
+                ],
+                "Resource": "arn:aws:s3:::tile23-portal-artefactos-bucket-jkapmppxxdsp/source/portal.zip",
+                "Effect": "Allow"
+              },
+              {
+                "Action": [
+                  "s3:PutObject",
+                  "s3:GetObject",
+                  "s3:GetObjectVersion",
+                  "s3:PutObjectTagging"
+                ],
+                "Resource": "arn:aws:s3:::tile23-portal-artefactos-bucket-jkapmppxxdsp/tile23-portal-ci/*",
+                "Effect": "Allow"
+              },
+              {
+                "Action": [
+                  "codebuild:StartBuild",
+                  "codebuild:BatchGetBuilds"
+                ],
+                "Resource": "arn:aws:codebuild:us-east-1:810100780158:project/tile23-portal-ci",
+                "Effect": "Allow"
+              }
+            ]
+          }
+        }
+      ],
+      "attached": {
+        "AttachedPolicies": []
+      }
+    }
+  }
+}

@@ -1,0 +1,1121 @@
+{
+  "captured_utc": "2026-12-01T19:01:56.063762+00:00",
+  "stacks": {
+    "tile23-portal": {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "StackName": "tile23-portal",
+      "ChangeSetId": "arn:aws:cloudformation:us-east-1:810100780158:changeSet/sumativa4-s17-20261201/abd9ecb3-f3d1-4ee0-8f2f-21d995b2b9d6",
+      "Description": "Portal TI serverless con observabilidad, alarmas y auditoria",
+      "Parameters": [
+        {
+          "ParameterKey": "ArtifactBucket",
+          "ParameterValue": "tile23-portal-artefactos-bucket-jkapmppxxdsp"
+        },
+        {
+          "ParameterKey": "DeployedAt",
+          "ParameterValue": "2026-12-01T18:58:53.304Z"
+        },
+        {
+          "ParameterKey": "Revision",
+          "ParameterValue": "ce31423b8521b0aa223f7aa66548fc7305d70df7"
+        },
+        {
+          "ParameterKey": "CodeKey",
+          "ParameterValue": "lambda/ce31423b8521b0aa223f7aa66548fc7305d70df7.zip"
+        },
+        {
+          "ParameterKey": "CodeVersion",
+          "ParameterValue": "61rWM6j26j90La_2X7qxbGhoWkcJMGZv"
+        },
+        {
+          "ParameterKey": "Release",
+          "ParameterValue": "v1.5.0"
+        }
+      ],
+      "CreationTime": "2026-11-16T19:15:05.142000+00:00",
+      "LastUpdatedTime": "2026-12-01T18:59:53.425000+00:00",
+      "RollbackConfiguration": {},
+      "StackStatus": "UPDATE_COMPLETE",
+      "DisableRollback": false,
+      "DeploymentConfig": {
+        "Mode": "STANDARD",
+        "DisableRollback": false
+      },
+      "NotificationARNs": [],
+      "Capabilities": [
+        "CAPABILITY_IAM"
+      ],
+      "Outputs": [
+        {
+          "OutputKey": "Function",
+          "OutputValue": "tile23-portal"
+        },
+        {
+          "OutputKey": "TopicArn",
+          "OutputValue": "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes"
+        },
+        {
+          "OutputKey": "Dashboard",
+          "OutputValue": "tile23-portal"
+        },
+        {
+          "OutputKey": "RuntimeRoleArn",
+          "OutputValue": "arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW"
+        },
+        {
+          "OutputKey": "ApiId",
+          "OutputValue": "ha4ykpn74a"
+        },
+        {
+          "OutputKey": "Url",
+          "OutputValue": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com"
+        },
+        {
+          "OutputKey": "QueueUrl",
+          "OutputValue": "https://sqs.us-east-1.amazonaws.com/810100780158/tile23-portal-incidentes"
+        },
+        {
+          "OutputKey": "TrailArn",
+          "OutputValue": "arn:aws:cloudtrail:us-east-1:810100780158:trail/tile23-portal"
+        },
+        {
+          "OutputKey": "AuditBucket",
+          "OutputValue": "tile23-portal-auditbucket-kbk6ejlvkz8g"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "Project",
+          "Value": "TILE23-Evaluacion4"
+        }
+      ],
+      "EnableTerminationProtection": false,
+      "DriftInformation": {
+        "StackDriftStatus": "NOT_CHECKED"
+      },
+      "LastOperations": [
+        {
+          "OperationType": "UPDATE_STACK",
+          "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f"
+        }
+      ]
+    },
+    "tile23-portal-ci": {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+      "StackName": "tile23-portal-ci",
+      "ChangeSetId": "arn:aws:cloudformation:us-east-1:810100780158:changeSet/awscli-cloudformation-package-deploy-1794857135/0044d9e2-1ec7-4a83-be13-98d728200671",
+      "Description": "Pipeline de validacion disparado por la publicacion de una revision en S3",
+      "Parameters": [
+        {
+          "ParameterKey": "ArtifactBucket",
+          "ParameterValue": "tile23-portal-artefactos-bucket-jkapmppxxdsp"
+        },
+        {
+          "ParameterKey": "FunctionName",
+          "ParameterValue": "tile23-portal"
+        },
+        {
+          "ParameterKey": "PortalUrl",
+          "ParameterValue": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com"
+        },
+        {
+          "ParameterKey": "ApiId",
+          "ParameterValue": "ha4ykpn74a"
+        },
+        {
+          "ParameterKey": "AuditBucket",
+          "ParameterValue": "tile23-portal-auditbucket-kbk6ejlvkz8g"
+        }
+      ],
+      "CreationTime": "2026-11-16T19:16:45.301000+00:00",
+      "LastUpdatedTime": "2026-11-16T19:25:46.972000+00:00",
+      "RollbackConfiguration": {},
+      "StackStatus": "UPDATE_COMPLETE",
+      "DisableRollback": false,
+      "DeploymentConfig": {
+        "Mode": "STANDARD",
+        "DisableRollback": false
+      },
+      "NotificationARNs": [],
+      "Capabilities": [
+        "CAPABILITY_IAM"
+      ],
+      "Outputs": [
+        {
+          "OutputKey": "Build",
+          "OutputValue": "tile23-portal-ci"
+        },
+        {
+          "OutputKey": "Rule",
+          "OutputValue": "tile23-portal-ci-source"
+        },
+        {
+          "OutputKey": "Pipeline",
+          "OutputValue": "tile23-portal-ci"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "Project",
+          "Value": "TILE23-Evaluacion4"
+        }
+      ],
+      "EnableTerminationProtection": false,
+      "DriftInformation": {
+        "StackDriftStatus": "NOT_CHECKED"
+      },
+      "LastOperations": [
+        {
+          "OperationType": "UPDATE_STACK",
+          "OperationId": "42551ad0-a2d5-479a-a65d-3a0c1d3ad43c"
+        }
+      ]
+    },
+    "tile23-portal-artefactos": {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-artefactos/26677b80-e1f1-11f1-90f7-0e9cbbb0f469",
+      "StackName": "tile23-portal-artefactos",
+      "ChangeSetId": "arn:aws:cloudformation:us-east-1:810100780158:changeSet/awscli-cloudformation-package-deploy-1794856458/c7a8816e-5fd4-452d-942a-2ef7a03e95d1",
+      "Description": "Almacen privado de artefactos para el Portal TI",
+      "CreationTime": "2026-11-16T19:08:47.378000+00:00",
+      "LastUpdatedTime": "2026-11-16T19:14:25.881000+00:00",
+      "RollbackConfiguration": {},
+      "StackStatus": "UPDATE_COMPLETE",
+      "DisableRollback": false,
+      "DeploymentConfig": {
+        "Mode": "STANDARD",
+        "DisableRollback": false
+      },
+      "NotificationARNs": [],
+      "Capabilities": [
+        "CAPABILITY_IAM"
+      ],
+      "Outputs": [
+        {
+          "OutputKey": "Bucket",
+          "OutputValue": "tile23-portal-artefactos-bucket-jkapmppxxdsp"
+        }
+      ],
+      "Tags": [
+        {
+          "Key": "Project",
+          "Value": "TILE23-Evaluacion4"
+        }
+      ],
+      "EnableTerminationProtection": false,
+      "DriftInformation": {
+        "StackDriftStatus": "NOT_CHECKED"
+      },
+      "LastOperations": [
+        {
+          "OperationType": "UPDATE_STACK",
+          "OperationId": "39edcdc3-f8a4-455f-b6f2-dde29c7af521"
+        }
+      ]
+    }
+  },
+  "resources": {
+    "tile23-portal": [
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Api",
+        "PhysicalResourceId": "ha4ykpn74a",
+        "ResourceType": "AWS::ApiGatewayV2::Api",
+        "Timestamp": "2026-11-16T19:15:14.992000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "AuditBucket",
+        "PhysicalResourceId": "tile23-portal-auditbucket-kbk6ejlvkz8g",
+        "ResourceType": "AWS::S3::Bucket",
+        "Timestamp": "2026-11-16T19:15:27.769000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "AuditBucketPolicy",
+        "PhysicalResourceId": "tile23-portal-auditbucket-kbk6ejlvkz8g",
+        "ResourceType": "AWS::S3::BucketPolicy",
+        "Timestamp": "2026-11-16T19:15:30.297000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Dashboard",
+        "PhysicalResourceId": "tile23-portal",
+        "ResourceType": "AWS::CloudWatch::Dashboard",
+        "Timestamp": "2026-12-01T19:00:13.941000+00:00",
+        "ResourceStatus": "UPDATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "DependencyAlarm",
+        "PhysicalResourceId": "tile23-portal-dependency",
+        "ResourceType": "AWS::CloudWatch::Alarm",
+        "Timestamp": "2026-11-16T19:15:33.366000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "DependencyFailures",
+        "PhysicalResourceId": "DependencyFailures-mYt9M0zNQwl7",
+        "ResourceType": "AWS::Logs::MetricFilter",
+        "Timestamp": "2026-11-16T19:15:25.535000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "FunctionLog",
+        "PhysicalResourceId": "/aws/lambda/tile23-portal",
+        "ResourceType": "AWS::Logs::LogGroup",
+        "Timestamp": "2026-11-16T19:15:22.938000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Health",
+        "PhysicalResourceId": "0opqjdp",
+        "ResourceType": "AWS::ApiGatewayV2::Route",
+        "Timestamp": "2026-11-16T19:15:44.510000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Home",
+        "PhysicalResourceId": "2nzxodd",
+        "ResourceType": "AWS::ApiGatewayV2::Route",
+        "Timestamp": "2026-11-16T19:15:44.474000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "HttpClientErrors",
+        "PhysicalResourceId": "tile23-portal-http-4xx",
+        "ResourceType": "AWS::CloudWatch::Alarm",
+        "Timestamp": "2026-11-16T19:15:33.181000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "HttpLog",
+        "PhysicalResourceId": "/aws/apigateway/tile23-portal",
+        "ResourceType": "AWS::Logs::LogGroup",
+        "Timestamp": "2026-11-16T19:15:22.988000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "HttpServerErrors",
+        "PhysicalResourceId": "tile23-portal-http-5xx",
+        "ResourceType": "AWS::CloudWatch::Alarm",
+        "Timestamp": "2026-11-16T19:15:33.036000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "IncidentKey",
+        "PhysicalResourceId": "14e6ef45-ebaa-463d-b332-13356e426517",
+        "ResourceType": "AWS::KMS::Key",
+        "Timestamp": "2026-11-16T19:15:29.874000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "IncidentQueue",
+        "PhysicalResourceId": "https://sqs.us-east-1.amazonaws.com/810100780158/tile23-portal-incidentes",
+        "ResourceType": "AWS::SQS::Queue",
+        "Timestamp": "2026-11-16T19:16:15.677000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "IncidentSubscription",
+        "PhysicalResourceId": "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes:1c73f692-0b18-42bb-a078-f00e8d5bd2d2",
+        "ResourceType": "AWS::SNS::Subscription",
+        "Timestamp": "2026-11-16T19:16:17.606000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "IncidentTopic",
+        "PhysicalResourceId": "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes",
+        "ResourceType": "AWS::SNS::Topic",
+        "Timestamp": "2026-11-16T19:15:16.698000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Integration",
+        "PhysicalResourceId": "49xt5gu",
+        "ResourceType": "AWS::ApiGatewayV2::Integration",
+        "Timestamp": "2026-11-16T19:15:42.427000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "InvokePortal",
+        "PhysicalResourceId": "tile23-portal-InvokePortal-bAPfLDgzm7OA",
+        "ResourceType": "AWS::Lambda::Permission",
+        "Timestamp": "2026-11-16T19:15:42.225000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "InvokeScheduledProbe",
+        "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-FjqPMxFiHmeG",
+        "ResourceType": "AWS::Lambda::Permission",
+        "Timestamp": "2026-12-01T19:00:13.661000+00:00",
+        "ResourceStatus": "UPDATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Portal",
+        "PhysicalResourceId": "tile23-portal",
+        "ResourceType": "AWS::Lambda::Function",
+        "Timestamp": "2026-12-01T19:00:10.492000+00:00",
+        "ResourceStatus": "UPDATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "QueuePolicy",
+        "PhysicalResourceId": "tile23-portal-QueuePolicy-YLulfpkhuUil",
+        "ResourceType": "AWS::SQS::QueuePolicy",
+        "Timestamp": "2026-12-01T19:00:27.323000+00:00",
+        "ResourceStatus": "UPDATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "RuntimeRole",
+        "PhysicalResourceId": "tile23-portal-RuntimeRole-eBqverknu2TW",
+        "ResourceType": "AWS::IAM::Role",
+        "Timestamp": "2026-11-16T19:15:30.096000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "ScheduledProbe",
+        "PhysicalResourceId": "tile23-portal-probe",
+        "ResourceType": "AWS::Events::Rule",
+        "Timestamp": "2026-11-16T19:19:47.688000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Services",
+        "PhysicalResourceId": "8s8fwjf",
+        "ResourceType": "AWS::ApiGatewayV2::Route",
+        "Timestamp": "2026-11-16T19:15:44.302000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Stage",
+        "PhysicalResourceId": "$default",
+        "ResourceType": "AWS::ApiGatewayV2::Stage",
+        "Timestamp": "2026-11-16T19:15:25.226000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Static",
+        "PhysicalResourceId": "z0pnhop",
+        "ResourceType": "AWS::ApiGatewayV2::Route",
+        "Timestamp": "2026-11-16T19:15:44.266000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "TopicPolicy",
+        "PhysicalResourceId": "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes",
+        "ResourceType": "AWS::SNS::TopicPolicy",
+        "Timestamp": "2026-11-16T19:15:18.111000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "LogicalResourceId": "Trail",
+        "PhysicalResourceId": "tile23-portal",
+        "ResourceType": "AWS::CloudTrail::Trail",
+        "Timestamp": "2026-11-16T19:15:32.831000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      }
+    ],
+    "tile23-portal-ci": [
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "Build",
+        "PhysicalResourceId": "tile23-portal-ci",
+        "ResourceType": "AWS::CodeBuild::Project",
+        "Timestamp": "2026-11-16T19:17:12.779000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "BuildLog",
+        "PhysicalResourceId": "/aws/codebuild/tile23-portal-ci",
+        "ResourceType": "AWS::Logs::LogGroup",
+        "Timestamp": "2026-11-16T19:17:03.001000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "BuildRole",
+        "PhysicalResourceId": "tile23-portal-ci-BuildRole-KxhwdPgF5MOW",
+        "ResourceType": "AWS::IAM::Role",
+        "Timestamp": "2026-11-16T19:17:10.271000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "EventRole",
+        "PhysicalResourceId": "tile23-portal-ci-EventRole-QD8UX6WxDkB7",
+        "ResourceType": "AWS::IAM::Role",
+        "Timestamp": "2026-11-16T19:17:51.522000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "Pipeline",
+        "PhysicalResourceId": "tile23-portal-ci",
+        "ResourceType": "AWS::CodePipeline::Pipeline",
+        "Timestamp": "2026-11-16T19:25:52.388000+00:00",
+        "ResourceStatus": "UPDATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "PipelineRole",
+        "PhysicalResourceId": "tile23-portal-ci-PipelineRole-2xL9LNnliaLp",
+        "ResourceType": "AWS::IAM::Role",
+        "Timestamp": "2026-11-16T19:17:30.450000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-ci",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-ci/4347a4e0-e1f2-11f1-8f8b-12ffe62f7925",
+        "LogicalResourceId": "SourceChanged",
+        "PhysicalResourceId": "tile23-portal-ci-source",
+        "ResourceType": "AWS::Events::Rule",
+        "Timestamp": "2026-11-16T19:18:54.237000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      }
+    ],
+    "tile23-portal-artefactos": [
+      {
+        "StackName": "tile23-portal-artefactos",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-artefactos/26677b80-e1f1-11f1-90f7-0e9cbbb0f469",
+        "LogicalResourceId": "Bucket",
+        "PhysicalResourceId": "tile23-portal-artefactos-bucket-jkapmppxxdsp",
+        "ResourceType": "AWS::S3::Bucket",
+        "Timestamp": "2026-11-16T19:14:51.178000+00:00",
+        "ResourceStatus": "UPDATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      },
+      {
+        "StackName": "tile23-portal-artefactos",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal-artefactos/26677b80-e1f1-11f1-90f7-0e9cbbb0f469",
+        "LogicalResourceId": "BucketPolicy",
+        "PhysicalResourceId": "tile23-portal-artefactos-bucket-jkapmppxxdsp",
+        "ResourceType": "AWS::S3::BucketPolicy",
+        "Timestamp": "2026-11-16T19:09:12.498000+00:00",
+        "ResourceStatus": "CREATE_COMPLETE",
+        "DriftInformation": {
+          "StackResourceDriftStatus": "NOT_CHECKED"
+        }
+      }
+    ]
+  },
+  "events": [
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "7b731bb0-edb9-11f1-aa59-0affec305acd",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-12-01T19:00:32.081000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-575a1ed2-2cb9-4092-934a-95a19dbd9bf8",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-qZAMW7S5pGGQ",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-12-01T19:00:31.764000+00:00",
+      "ResourceStatus": "DELETE_COMPLETE",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-b9b051b8-a426-4d7a-a914-69b82b28aa8a",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-qZAMW7S5pGGQ",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-12-01T19:00:30.809000+00:00",
+      "ResourceStatus": "DELETE_IN_PROGRESS",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "7a107e70-edb9-11f1-9009-0e13fb1a6699",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-12-01T19:00:29.778000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE_CLEANUP_IN_PROGRESS",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "QueuePolicy-UPDATE_COMPLETE-2026-12-01T19:00:27.323Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "QueuePolicy",
+      "PhysicalResourceId": "tile23-portal-QueuePolicy-YLulfpkhuUil",
+      "ResourceType": "AWS::SQS::QueuePolicy",
+      "Timestamp": "2026-12-01T19:00:27.323000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ResourceProperties": "{\"PolicyDocument\":{\"Version\":\"2012-10-17\",\"Statement\":[{\"Condition\":{\"Bool\":{\"aws:SecureTransport\":\"false\"}},\"Action\":\"sqs:*\",\"Resource\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"Effect\":\"Deny\",\"Principal\":\"*\",\"Sid\":\"RequireTLS\"},{\"Condition\":{\"ArnEquals\":{\"aws:SourceArn\":\"arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes\"}},\"Action\":\"sqs:SendMessage\",\"Resource\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"Effect\":\"Allow\",\"Principal\":{\"Service\":\"sns.amazonaws.com\"}}]},\"Queues\":[\"https://sqs.us-east-1.amazonaws.com/810100780158/tile23-portal-incidentes\"]}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Dashboard-UPDATE_COMPLETE-2026-12-01T19:00:13.941Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "Dashboard",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::CloudWatch::Dashboard",
+      "Timestamp": "2026-12-01T19:00:13.941000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ResourceProperties": "{\"DashboardName\":\"tile23-portal\",\"DashboardBody\":\"{\\\"widgets\\\":[\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":0,\\\"y\\\":0,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"API HTTPS ? volumen y errores\\\",\\\"stat\\\":\\\"Sum\\\",\\\"period\\\":60,\\\"metrics\\\":[[\\\"AWS/ApiGateway\\\",\\\"Count\\\",\\\"ApiId\\\",\\\"ha4ykpn74a\\\"],[\\\".\\\",\\\"4xx\\\",\\\".\\\",\\\".\\\"],[\\\".\\\",\\\"5xx\\\",\\\".\\\",\\\".\\\"]]}},\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":12,\\\"y\\\":0,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"Latencia de API y Lambda p95\\\",\\\"stat\\\":\\\"p95\\\",\\\"period\\\":60,\\\"metrics\\\":[[\\\"AWS/ApiGateway\\\",\\\"Latency\\\",\\\"ApiId\\\",\\\"ha4ykpn74a\\\"],[\\\"AWS/Lambda\\\",\\\"Duration\\\",\\\"FunctionName\\\",\\\"tile23-portal\\\"]]}},\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":0,\\\"y\\\":6,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"Ejecuciones y fallos Lambda\\\",\\\"stat\\\":\\\"Sum\\\",\\\"period\\\":60,\\\"metrics\\\":[[\\\"AWS/Lambda\\\",\\\"Invocations\\\",\\\"FunctionName\\\",\\\"tile23-portal\\\"],[\\\".\\\",\\\"Errors\\\",\\\".\\\",\\\".\\\"],[\\\".\\\",\\\"Throttles\\\",\\\".\\\",\\\".\\\"]]}},\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":12,\\\"y\\\":6,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"Dependencias ? resultados no disponibles\\\",\\\"stat\\\":\\\"Sum\\\",\\\"period\\\":300,\\\"metrics\\\":[[\\\"PortalTI/tile23-portal\\\",\\\"DependencyFailures\\\"]]}},\\n{\\\"type\\\":\\\"alarm\\\",\\\"x\\\":0,\\\"y\\\":12,\\\"width\\\":24,\\\"height\\\":3,\\\"properties\\\":{\\\"title\\\":\\\"Alarmas del portal\\\",\\\"alarms\\\":[\\\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-4xx\\\",\\\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-5xx\\\",\\\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-dependency\\\"]}}\\n]}\\n\"}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-UPDATE_COMPLETE-2026-12-01T19:00:13.661Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-FjqPMxFiHmeG",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-12-01T19:00:13.661000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ResourceProperties": "{\"FunctionName\":\"tile23-portal\",\"Action\":\"lambda:InvokeFunction\",\"SourceArn\":\"arn:aws:events:us-east-1:810100780158:rule/tile23-portal-probe\",\"SourceAccount\":\"810100780158\",\"Principal\":\"events.amazonaws.com\"}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-UPDATE_IN_PROGRESS-2026-12-01T19:00:13.228Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-FjqPMxFiHmeG",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-12-01T19:00:13.228000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceStatusReason": "Resource creation Initiated",
+      "ResourceProperties": "{\"FunctionName\":\"tile23-portal\",\"Action\":\"lambda:InvokeFunction\",\"SourceArn\":\"arn:aws:events:us-east-1:810100780158:rule/tile23-portal-probe\",\"SourceAccount\":\"810100780158\",\"Principal\":\"events.amazonaws.com\"}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-UPDATE_IN_PROGRESS-2026-12-01T19:00:12.354Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-qZAMW7S5pGGQ",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-12-01T19:00:12.354000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceStatusReason": "Requested update requires the creation of a new physical resource; hence creating one.",
+      "ResourceProperties": "{\"FunctionName\":\"tile23-portal\",\"Action\":\"lambda:InvokeFunction\",\"SourceArn\":\"arn:aws:events:us-east-1:810100780158:rule/tile23-portal-probe\",\"SourceAccount\":\"810100780158\",\"Principal\":\"events.amazonaws.com\"}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Dashboard-UPDATE_IN_PROGRESS-2026-12-01T19:00:12.172Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "Dashboard",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::CloudWatch::Dashboard",
+      "Timestamp": "2026-12-01T19:00:12.172000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceProperties": "{\"DashboardName\":\"tile23-portal\",\"DashboardBody\":\"{\\\"widgets\\\":[\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":0,\\\"y\\\":0,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"API HTTPS ? volumen y errores\\\",\\\"stat\\\":\\\"Sum\\\",\\\"period\\\":60,\\\"metrics\\\":[[\\\"AWS/ApiGateway\\\",\\\"Count\\\",\\\"ApiId\\\",\\\"ha4ykpn74a\\\"],[\\\".\\\",\\\"4xx\\\",\\\".\\\",\\\".\\\"],[\\\".\\\",\\\"5xx\\\",\\\".\\\",\\\".\\\"]]}},\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":12,\\\"y\\\":0,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"Latencia de API y Lambda p95\\\",\\\"stat\\\":\\\"p95\\\",\\\"period\\\":60,\\\"metrics\\\":[[\\\"AWS/ApiGateway\\\",\\\"Latency\\\",\\\"ApiId\\\",\\\"ha4ykpn74a\\\"],[\\\"AWS/Lambda\\\",\\\"Duration\\\",\\\"FunctionName\\\",\\\"tile23-portal\\\"]]}},\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":0,\\\"y\\\":6,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"Ejecuciones y fallos Lambda\\\",\\\"stat\\\":\\\"Sum\\\",\\\"period\\\":60,\\\"metrics\\\":[[\\\"AWS/Lambda\\\",\\\"Invocations\\\",\\\"FunctionName\\\",\\\"tile23-portal\\\"],[\\\".\\\",\\\"Errors\\\",\\\".\\\",\\\".\\\"],[\\\".\\\",\\\"Throttles\\\",\\\".\\\",\\\".\\\"]]}},\\n{\\\"type\\\":\\\"metric\\\",\\\"x\\\":12,\\\"y\\\":6,\\\"width\\\":12,\\\"height\\\":6,\\\"properties\\\":{\\\"region\\\":\\\"us-east-1\\\",\\\"title\\\":\\\"Dependencias ? resultados no disponibles\\\",\\\"stat\\\":\\\"Sum\\\",\\\"period\\\":300,\\\"metrics\\\":[[\\\"PortalTI/tile23-portal\\\",\\\"DependencyFailures\\\"]]}},\\n{\\\"type\\\":\\\"alarm\\\",\\\"x\\\":0,\\\"y\\\":12,\\\"width\\\":24,\\\"height\\\":3,\\\"properties\\\":{\\\"title\\\":\\\"Alarmas del portal\\\",\\\"alarms\\\":[\\\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-4xx\\\",\\\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-5xx\\\",\\\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-dependency\\\"]}}\\n]}\\n\"}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Portal-UPDATE_COMPLETE-2026-12-01T19:00:10.492Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "Portal",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::Lambda::Function",
+      "Timestamp": "2026-12-01T19:00:10.492000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ResourceProperties": "{\"Role\":\"arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW\",\"FunctionName\":\"tile23-portal\",\"MemorySize\":\"256\",\"Runtime\":\"python3.12\",\"Timeout\":\"10\",\"LoggingConfig\":{\"LogFormat\":\"JSON\",\"ApplicationLogLevel\":\"INFO\",\"SystemLogLevel\":\"INFO\"},\"Handler\":\"app.lambda_entry.handler\",\"Environment\":{\"Variables\":{\"APP_ENV\":\"evaluacion\",\"DEPLOYED_AT\":\"2026-12-01T18:58:53.304Z\",\"APP_VERSION\":\"v1.5.0\",\"APP_REVISION\":\"ce31423b8521b0aa223f7aa66548fc7305d70df7\"}},\"Code\":{\"S3ObjectVersion\":\"61rWM6j26j90La_2X7qxbGhoWkcJMGZv\",\"S3Bucket\":\"tile23-portal-artefactos-bucket-jkapmppxxdsp\",\"S3Key\":\"lambda/ce31423b8521b0aa223f7aa66548fc7305d70df7.zip\"}}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Portal-UPDATE_IN_PROGRESS-2026-12-01T18:59:56.802Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "Portal",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::Lambda::Function",
+      "Timestamp": "2026-12-01T18:59:56.802000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceProperties": "{\"Role\":\"arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW\",\"FunctionName\":\"tile23-portal\",\"MemorySize\":\"256\",\"Runtime\":\"python3.12\",\"Timeout\":\"10\",\"LoggingConfig\":{\"LogFormat\":\"JSON\",\"ApplicationLogLevel\":\"INFO\",\"SystemLogLevel\":\"INFO\"},\"Handler\":\"app.lambda_entry.handler\",\"Environment\":{\"Variables\":{\"APP_ENV\":\"evaluacion\",\"DEPLOYED_AT\":\"2026-12-01T18:58:53.304Z\",\"APP_VERSION\":\"v1.5.0\",\"APP_REVISION\":\"ce31423b8521b0aa223f7aa66548fc7305d70df7\"}},\"Code\":{\"S3ObjectVersion\":\"61rWM6j26j90La_2X7qxbGhoWkcJMGZv\",\"S3Bucket\":\"tile23-portal-artefactos-bucket-jkapmppxxdsp\",\"S3Key\":\"lambda/ce31423b8521b0aa223f7aa66548fc7305d70df7.zip\"}}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "QueuePolicy-UPDATE_IN_PROGRESS-2026-12-01T18:59:56.473Z",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "QueuePolicy",
+      "PhysicalResourceId": "tile23-portal-QueuePolicy-YLulfpkhuUil",
+      "ResourceType": "AWS::SQS::QueuePolicy",
+      "Timestamp": "2026-12-01T18:59:56.473000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceProperties": "{\"PolicyDocument\":{\"Version\":\"2012-10-17\",\"Statement\":[{\"Condition\":{\"Bool\":{\"aws:SecureTransport\":\"false\"}},\"Action\":\"sqs:*\",\"Resource\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"Effect\":\"Deny\",\"Principal\":\"*\",\"Sid\":\"RequireTLS\"},{\"Condition\":{\"ArnEquals\":{\"aws:SourceArn\":\"arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes\"}},\"Action\":\"sqs:SendMessage\",\"Resource\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"Effect\":\"Allow\",\"Principal\":{\"Service\":\"sns.amazonaws.com\"}}]},\"Queues\":[\"https://sqs.us-east-1.amazonaws.com/810100780158/tile23-portal-incidentes\"]}",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "6467c150-edb9-11f1-b763-12ffccbe6517",
+      "StackName": "tile23-portal",
+      "OperationId": "56ee502b-2fc5-4cbb-9ee2-35a88dd9828f",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-12-01T18:59:53.425000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceStatusReason": "User Initiated",
+      "ClientRequestToken": "4cf80b21-880a-437e-a595-652452aa8829"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "7835a480-e1f3-11f1-89e6-0affc174b0d1",
+      "StackName": "tile23-portal",
+      "OperationId": "e92cf399-d6c5-405f-b84a-b7b4e539fff2",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:25:23.503000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ClientRequestToken": "506f87a9-691c-4500-9941-3641b87d9738"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "77ae4c10-e1f3-11f1-8216-0afff2184917",
+      "StackName": "tile23-portal",
+      "OperationId": "e92cf399-d6c5-405f-b84a-b7b4e539fff2",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:25:22.636000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE_CLEANUP_IN_PROGRESS",
+      "ClientRequestToken": "506f87a9-691c-4500-9941-3641b87d9738"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Portal-UPDATE_COMPLETE-2026-11-16T19:25:19.457Z",
+      "StackName": "tile23-portal",
+      "OperationId": "e92cf399-d6c5-405f-b84a-b7b4e539fff2",
+      "LogicalResourceId": "Portal",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::Lambda::Function",
+      "Timestamp": "2026-11-16T19:25:19.457000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ResourceProperties": "{\"Role\":\"arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW\",\"FunctionName\":\"tile23-portal\",\"MemorySize\":\"256\",\"Runtime\":\"python3.12\",\"Timeout\":\"10\",\"LoggingConfig\":{\"LogFormat\":\"JSON\",\"ApplicationLogLevel\":\"INFO\",\"SystemLogLevel\":\"INFO\"},\"Handler\":\"app.lambda_entry.handler\",\"Environment\":{\"Variables\":{\"APP_ENV\":\"evaluacion\",\"DEPLOYED_AT\":\"2026-11-16T19:24:49.423288+00:00\",\"APP_VERSION\":\"v1.3.0\",\"APP_REVISION\":\"e880a7df641a58fa4c72988253f3a3e2084a599c\"}},\"Code\":{\"S3ObjectVersion\":\"bmxLNMVHlweHaINI2frQRYs2iJrTvGzd\",\"S3Bucket\":\"tile23-portal-artefactos-bucket-jkapmppxxdsp\",\"S3Key\":\"lambda/e880a7df641a58fa4c72988253f3a3e2084a599c.zip\"}}",
+      "ClientRequestToken": "506f87a9-691c-4500-9941-3641b87d9738"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Portal-UPDATE_IN_PROGRESS-2026-11-16T19:25:05.586Z",
+      "StackName": "tile23-portal",
+      "OperationId": "e92cf399-d6c5-405f-b84a-b7b4e539fff2",
+      "LogicalResourceId": "Portal",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::Lambda::Function",
+      "Timestamp": "2026-11-16T19:25:05.586000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceProperties": "{\"Role\":\"arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW\",\"FunctionName\":\"tile23-portal\",\"MemorySize\":\"256\",\"Runtime\":\"python3.12\",\"Timeout\":\"10\",\"LoggingConfig\":{\"LogFormat\":\"JSON\",\"ApplicationLogLevel\":\"INFO\",\"SystemLogLevel\":\"INFO\"},\"Handler\":\"app.lambda_entry.handler\",\"Environment\":{\"Variables\":{\"APP_ENV\":\"evaluacion\",\"DEPLOYED_AT\":\"2026-11-16T19:24:49.423288+00:00\",\"APP_VERSION\":\"v1.3.0\",\"APP_REVISION\":\"e880a7df641a58fa4c72988253f3a3e2084a599c\"}},\"Code\":{\"S3ObjectVersion\":\"bmxLNMVHlweHaINI2frQRYs2iJrTvGzd\",\"S3Bucket\":\"tile23-portal-artefactos-bucket-jkapmppxxdsp\",\"S3Key\":\"lambda/e880a7df641a58fa4c72988253f3a3e2084a599c.zip\"}}",
+      "ClientRequestToken": "506f87a9-691c-4500-9941-3641b87d9738"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "6b6ca1e0-e1f3-11f1-b074-0ed767de901b",
+      "StackName": "tile23-portal",
+      "OperationId": "e92cf399-d6c5-405f-b84a-b7b4e539fff2",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:25:02.051000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceStatusReason": "User Initiated",
+      "ClientRequestToken": "506f87a9-691c-4500-9941-3641b87d9738"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "b30b8d50-e1f2-11f1-b3a8-0affe499c147",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:19:52.713000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "b28bd600-e1f2-11f1-884d-0effe076c7af",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:19:51.899000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE_CLEANUP_IN_PROGRESS",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-CREATE_COMPLETE-2026-11-16T19:19:49.692Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-qZAMW7S5pGGQ",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-11-16T19:19:49.692000+00:00",
+      "ResourceStatus": "CREATE_COMPLETE",
+      "ResourceProperties": "{\"FunctionName\":\"tile23-portal\",\"Action\":\"lambda:InvokeFunction\",\"SourceArn\":\"arn:aws:events:us-east-1:810100780158:rule/tile23-portal-probe\",\"Principal\":\"events.amazonaws.com\"}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-CREATE_IN_PROGRESS-2026-11-16T19:19:49.192Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-qZAMW7S5pGGQ",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-11-16T19:19:49.192000+00:00",
+      "ResourceStatus": "CREATE_IN_PROGRESS",
+      "ResourceStatusReason": "Resource creation Initiated",
+      "ResourceProperties": "{\"FunctionName\":\"tile23-portal\",\"Action\":\"lambda:InvokeFunction\",\"SourceArn\":\"arn:aws:events:us-east-1:810100780158:rule/tile23-portal-probe\",\"Principal\":\"events.amazonaws.com\"}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "InvokeScheduledProbe-CREATE_IN_PROGRESS-2026-11-16T19:19:48.297Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "InvokeScheduledProbe",
+      "PhysicalResourceId": "",
+      "ResourceType": "AWS::Lambda::Permission",
+      "Timestamp": "2026-11-16T19:19:48.297000+00:00",
+      "ResourceStatus": "CREATE_IN_PROGRESS",
+      "ResourceProperties": "{\"FunctionName\":\"tile23-portal\",\"Action\":\"lambda:InvokeFunction\",\"SourceArn\":\"arn:aws:events:us-east-1:810100780158:rule/tile23-portal-probe\",\"Principal\":\"events.amazonaws.com\"}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "ScheduledProbe-CREATE_COMPLETE-2026-11-16T19:19:47.688Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "ScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-probe",
+      "ResourceType": "AWS::Events::Rule",
+      "Timestamp": "2026-11-16T19:19:47.688000+00:00",
+      "ResourceStatus": "CREATE_COMPLETE",
+      "ResourceProperties": "{\"ScheduleExpression\":\"rate(5 minutes)\",\"State\":\"ENABLED\",\"Targets\":[{\"Input\":\"{\\\"source\\\":\\\"portal.scheduler\\\"}\",\"Id\":\"PortalProbe\",\"Arn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\"}],\"Name\":\"tile23-portal-probe\"}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "ScheduledProbe-CREATE_IN_PROGRESS-2026-11-16T19:18:46.667Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "ScheduledProbe",
+      "PhysicalResourceId": "tile23-portal-probe",
+      "ResourceType": "AWS::Events::Rule",
+      "Timestamp": "2026-11-16T19:18:46.667000+00:00",
+      "ResourceStatus": "CREATE_IN_PROGRESS",
+      "ResourceStatusReason": "Resource creation Initiated",
+      "ResourceProperties": "{\"ScheduleExpression\":\"rate(5 minutes)\",\"State\":\"ENABLED\",\"Targets\":[{\"Input\":\"{\\\"source\\\":\\\"portal.scheduler\\\"}\",\"Id\":\"PortalProbe\",\"Arn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\"}],\"Name\":\"tile23-portal-probe\"}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "ScheduledProbe-CREATE_IN_PROGRESS-2026-11-16T19:18:45.685Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "ScheduledProbe",
+      "PhysicalResourceId": "",
+      "ResourceType": "AWS::Events::Rule",
+      "Timestamp": "2026-11-16T19:18:45.685000+00:00",
+      "ResourceStatus": "CREATE_IN_PROGRESS",
+      "ResourceProperties": "{\"ScheduleExpression\":\"rate(5 minutes)\",\"State\":\"ENABLED\",\"Targets\":[{\"Input\":\"{\\\"source\\\":\\\"portal.scheduler\\\"}\",\"Id\":\"PortalProbe\",\"Arn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\"}],\"Name\":\"tile23-portal-probe\"}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Portal-UPDATE_COMPLETE-2026-11-16T19:18:45.162Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "Portal",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::Lambda::Function",
+      "Timestamp": "2026-11-16T19:18:45.162000+00:00",
+      "ResourceStatus": "UPDATE_COMPLETE",
+      "ResourceProperties": "{\"Role\":\"arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW\",\"FunctionName\":\"tile23-portal\",\"MemorySize\":\"256\",\"Runtime\":\"python3.12\",\"Timeout\":\"10\",\"LoggingConfig\":{\"LogFormat\":\"JSON\",\"ApplicationLogLevel\":\"INFO\",\"SystemLogLevel\":\"INFO\"},\"Handler\":\"app.lambda_entry.handler\",\"Environment\":{\"Variables\":{\"APP_ENV\":\"evaluacion\",\"DEPLOYED_AT\":\"2026-11-16T19:18:15.222767+00:00\",\"APP_VERSION\":\"v1.3.0\",\"APP_REVISION\":\"b31dde6544ed73bc2b4f6ea62cd8762735a740af\"}},\"Code\":{\"S3ObjectVersion\":\"p2M_5jCydLSyvqMVyGxkTgPmJO8XU._f\",\"S3Bucket\":\"tile23-portal-artefactos-bucket-jkapmppxxdsp\",\"S3Key\":\"lambda/b31dde6544ed73bc2b4f6ea62cd8762735a740af.zip\"}}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "Portal-UPDATE_IN_PROGRESS-2026-11-16T19:18:31.226Z",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "Portal",
+      "PhysicalResourceId": "tile23-portal",
+      "ResourceType": "AWS::Lambda::Function",
+      "Timestamp": "2026-11-16T19:18:31.226000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceProperties": "{\"Role\":\"arn:aws:iam::810100780158:role/tile23-portal-RuntimeRole-eBqverknu2TW\",\"FunctionName\":\"tile23-portal\",\"MemorySize\":\"256\",\"Runtime\":\"python3.12\",\"Timeout\":\"10\",\"LoggingConfig\":{\"LogFormat\":\"JSON\",\"ApplicationLogLevel\":\"INFO\",\"SystemLogLevel\":\"INFO\"},\"Handler\":\"app.lambda_entry.handler\",\"Environment\":{\"Variables\":{\"APP_ENV\":\"evaluacion\",\"DEPLOYED_AT\":\"2026-11-16T19:18:15.222767+00:00\",\"APP_VERSION\":\"v1.3.0\",\"APP_REVISION\":\"b31dde6544ed73bc2b4f6ea62cd8762735a740af\"}},\"Code\":{\"S3ObjectVersion\":\"p2M_5jCydLSyvqMVyGxkTgPmJO8XU._f\",\"S3Bucket\":\"tile23-portal-artefactos-bucket-jkapmppxxdsp\",\"S3Key\":\"lambda/b31dde6544ed73bc2b4f6ea62cd8762735a740af.zip\"}}",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "806a2050-e1f2-11f1-ba43-0e08b184dc4d",
+      "StackName": "tile23-portal",
+      "OperationId": "369c59af-637a-4168-9ef2-a11f48a115b7",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:18:27.775000+00:00",
+      "ResourceStatus": "UPDATE_IN_PROGRESS",
+      "ResourceStatusReason": "User Initiated",
+      "ClientRequestToken": "f04bfc63-0d33-4e05-8d03-ea2a6240c8f9"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "34087220-e1f2-11f1-8323-12ffe03de96b",
+      "StackName": "tile23-portal",
+      "OperationId": "94a22077-493e-40f7-96c7-e82ecb4852b2",
+      "LogicalResourceId": "tile23-portal",
+      "PhysicalResourceId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "ResourceType": "AWS::CloudFormation::Stack",
+      "Timestamp": "2026-11-16T19:16:19.629000+00:00",
+      "ResourceStatus": "CREATE_COMPLETE",
+      "ClientRequestToken": "3ce2ca3f-7ec1-4c43-a0aa-fcfa6b7a2fed"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "IncidentSubscription-CREATE_COMPLETE-2026-11-16T19:16:17.606Z",
+      "StackName": "tile23-portal",
+      "OperationId": "94a22077-493e-40f7-96c7-e82ecb4852b2",
+      "LogicalResourceId": "IncidentSubscription",
+      "PhysicalResourceId": "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes:1c73f692-0b18-42bb-a078-f00e8d5bd2d2",
+      "ResourceType": "AWS::SNS::Subscription",
+      "Timestamp": "2026-11-16T19:16:17.606000+00:00",
+      "ResourceStatus": "CREATE_COMPLETE",
+      "ResourceProperties": "{\"RawMessageDelivery\":\"true\",\"Endpoint\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"TopicArn\":\"arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes\",\"Protocol\":\"sqs\"}",
+      "ClientRequestToken": "3ce2ca3f-7ec1-4c43-a0aa-fcfa6b7a2fed"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "IncidentSubscription-CREATE_IN_PROGRESS-2026-11-16T19:16:17.067Z",
+      "StackName": "tile23-portal",
+      "OperationId": "94a22077-493e-40f7-96c7-e82ecb4852b2",
+      "LogicalResourceId": "IncidentSubscription",
+      "PhysicalResourceId": "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes:1c73f692-0b18-42bb-a078-f00e8d5bd2d2",
+      "ResourceType": "AWS::SNS::Subscription",
+      "Timestamp": "2026-11-16T19:16:17.067000+00:00",
+      "ResourceStatus": "CREATE_IN_PROGRESS",
+      "ResourceStatusReason": "Resource creation Initiated",
+      "ResourceProperties": "{\"RawMessageDelivery\":\"true\",\"Endpoint\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"TopicArn\":\"arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes\",\"Protocol\":\"sqs\"}",
+      "ClientRequestToken": "3ce2ca3f-7ec1-4c43-a0aa-fcfa6b7a2fed"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "IncidentSubscription-CREATE_IN_PROGRESS-2026-11-16T19:16:16.086Z",
+      "StackName": "tile23-portal",
+      "OperationId": "94a22077-493e-40f7-96c7-e82ecb4852b2",
+      "LogicalResourceId": "IncidentSubscription",
+      "PhysicalResourceId": "",
+      "ResourceType": "AWS::SNS::Subscription",
+      "Timestamp": "2026-11-16T19:16:16.086000+00:00",
+      "ResourceStatus": "CREATE_IN_PROGRESS",
+      "ResourceProperties": "{\"RawMessageDelivery\":\"true\",\"Endpoint\":\"arn:aws:sqs:us-east-1:810100780158:tile23-portal-incidentes\",\"TopicArn\":\"arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes\",\"Protocol\":\"sqs\"}",
+      "ClientRequestToken": "3ce2ca3f-7ec1-4c43-a0aa-fcfa6b7a2fed"
+    },
+    {
+      "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+      "EventId": "IncidentQueue-CREATE_COMPLETE-2026-11-16T19:16:15.677Z",
+      "StackName": "tile23-portal",
+      "OperationId": "94a22077-493e-40f7-96c7-e82ecb4852b2",
+      "LogicalResourceId": "IncidentQueue",
+      "PhysicalResourceId": "https://sqs.us-east-1.amazonaws.com/810100780158/tile23-portal-incidentes",
+      "ResourceType": "AWS::SQS::Queue",
+      "Timestamp": "2026-11-16T19:16:15.677000+00:00",
+      "ResourceStatus": "CREATE_COMPLETE",
+      "ResourceProperties": "{\"SqsManagedSseEnabled\":\"true\",\"MessageRetentionPeriod\":\"345600\",\"QueueName\":\"tile23-portal-incidentes\"}",
+      "ClientRequestToken": "3ce2ca3f-7ec1-4c43-a0aa-fcfa6b7a2fed"
+    }
+  ]
+}

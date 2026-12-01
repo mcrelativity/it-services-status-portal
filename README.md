@@ -63,6 +63,8 @@ La política de logs, las rutas, la confianza entre servicios y el cifrado se de
 
 [Controles y correspondencia con estándares](docs/sumativa-4/seguridad.md)
 
+[Informe, video e índice de evidencias de esta sumativa](docs/sumativa-4/README.md)
+
 ## Monitoreo y operación
 
 Los umbrales son tres HTTP 4xx por minuto, un HTTP 5xx por minuto y tres dependencias no disponibles en cinco minutos. Los logs describen ruta, estado, requestId, destino, latencia y fecha. CloudTrail cubre cambios de administración en varias regiones. Las evidencias de esta entrega se capturan el 1 de diciembre de 2026.

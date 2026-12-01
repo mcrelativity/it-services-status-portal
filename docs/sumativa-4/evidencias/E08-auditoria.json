@@ -1,0 +1,348 @@
+{
+  "capturado_utc": "2026-12-01T19:05:43.541580+00:00",
+  "trail": {
+    "IsLogging": true,
+    "LatestDeliveryTime": "2026-12-01T19:04:46.197000+00:00",
+    "StartLoggingTime": "2026-11-16T19:15:31.823000+00:00",
+    "LatestDigestDeliveryTime": "2026-12-01T18:17:51.356000+00:00",
+    "LatestDeliveryAttemptTime": "2026-12-01T19:04:46Z",
+    "LatestNotificationAttemptTime": "",
+    "LatestNotificationAttemptSucceeded": "",
+    "LatestDeliveryAttemptSucceeded": "2026-12-01T19:04:46Z",
+    "TimeLoggingStarted": "2026-11-16T19:15:31Z",
+    "TimeLoggingStopped": ""
+  },
+  "events": {
+    "Events": [
+      {
+        "EventId": "e63395e8-400b-4204-ba89-d7ffaca60a48",
+        "EventName": "DescribeStacks",
+        "EventTime": "2026-12-01T19:03:56+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "e63395e8-400b-4204-ba89-d7ffaca60a48",
+          "eventTime": "2026-12-01T19:03:56Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStacks",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      },
+      {
+        "EventId": "bc802dad-4a74-4de8-9549-8adf61f1ef90",
+        "EventName": "DescribeStackResources",
+        "EventTime": "2026-12-01T19:03:03+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "bc802dad-4a74-4de8-9549-8adf61f1ef90",
+          "eventTime": "2026-12-01T19:03:03Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStackResources",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal-ci"
+          }
+        }
+      },
+      {
+        "EventId": "32ac8ac6-3ce4-406d-8460-6b54df3f83f1",
+        "EventName": "DescribeStackResources",
+        "EventTime": "2026-12-01T19:03:02+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "32ac8ac6-3ce4-406d-8460-6b54df3f83f1",
+          "eventTime": "2026-12-01T19:03:02Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStackResources",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      },
+      {
+        "EventId": "07c5ee44-a7da-4627-8ef4-75a79981dd0e",
+        "EventName": "DescribeStackResources",
+        "EventTime": "2026-12-01T19:01:55+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "07c5ee44-a7da-4627-8ef4-75a79981dd0e",
+          "eventTime": "2026-12-01T19:01:55Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStackResources",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal-ci"
+          }
+        }
+      },
+      {
+        "EventId": "17567f66-0ed3-45a0-a914-c6ed50c83cab",
+        "EventName": "DescribeStackResources",
+        "EventTime": "2026-12-01T19:01:55+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "17567f66-0ed3-45a0-a914-c6ed50c83cab",
+          "eventTime": "2026-12-01T19:01:55Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStackResources",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      },
+      {
+        "EventId": "80f67105-e669-4646-ae5d-e88e4ef16b4b",
+        "EventName": "DescribeStackResources",
+        "EventTime": "2026-12-01T19:01:55+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "80f67105-e669-4646-ae5d-e88e4ef16b4b",
+          "eventTime": "2026-12-01T19:01:55Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStackResources",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal-artefactos"
+          }
+        }
+      },
+      {
+        "EventId": "c373f2aa-3f17-4bfd-b528-2eec657b8a73",
+        "EventName": "DescribeStacks",
+        "EventTime": "2026-12-01T19:01:55+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "c373f2aa-3f17-4bfd-b528-2eec657b8a73",
+          "eventTime": "2026-12-01T19:01:55Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStacks",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal-artefactos"
+          }
+        }
+      },
+      {
+        "EventId": "f1b384b9-1d9b-4ed4-a674-74754b901949",
+        "EventName": "DescribeStackEvents",
+        "EventTime": "2026-12-01T19:01:55+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "f1b384b9-1d9b-4ed4-a674-74754b901949",
+          "eventTime": "2026-12-01T19:01:55Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStackEvents",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      },
+      {
+        "EventId": "a3f2fb29-bcfa-4d76-8455-7b86f09c4c09",
+        "EventName": "DescribeStacks",
+        "EventTime": "2026-12-01T19:01:54+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "a3f2fb29-bcfa-4d76-8455-7b86f09c4c09",
+          "eventTime": "2026-12-01T19:01:54Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStacks",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal-ci"
+          }
+        }
+      },
+      {
+        "EventId": "fb977d95-1394-42bc-9981-0ac35ac646e8",
+        "EventName": "DescribeStacks",
+        "EventTime": "2026-12-01T19:01:54+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "fb977d95-1394-42bc-9981-0ac35ac646e8",
+          "eventTime": "2026-12-01T19:01:54Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStacks",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      },
+      {
+        "EventId": "2ee5af14-2a2f-42d9-87b7-0c1d7f209823",
+        "EventName": "DescribeStacks",
+        "EventTime": "2026-12-01T19:01:15+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "2ee5af14-2a2f-42d9-87b7-0c1d7f209823",
+          "eventTime": "2026-12-01T19:01:15Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStacks",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      },
+      {
+        "EventId": "eabd9763-1eb1-4868-9737-70d25752ae0d",
+        "EventName": "CreateChangeSet",
+        "EventTime": "2026-12-01T18:59:06+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [
+          {
+            "ResourceType": "AWS::CloudFormation::Stack",
+            "ResourceName": "tile23-portal"
+          }
+        ],
+        "Detail": {
+          "eventID": "eabd9763-1eb1-4868-9737-70d25752ae0d",
+          "eventTime": "2026-12-01T18:59:06Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "CreateChangeSet",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal",
+            "parameters": [
+              {
+                "parameterKey": "ArtifactBucket"
+              },
+              {
+                "parameterKey": "DeployedAt"
+              },
+              {
+                "parameterKey": "Revision"
+              },
+              {
+                "parameterKey": "CodeKey"
+              },
+              {
+                "parameterKey": "CodeVersion"
+              },
+              {
+                "parameterKey": "Release"
+              }
+            ],
+            "capabilities": [
+              "CAPABILITY_IAM"
+            ],
+            "changeSetName": "sumativa4-s17-20261201",
+            "description": "Sumativa S17, revision ce31423b8521b0aa223f7aa66548fc7305d70df7: controles de aplicacion y confianza AWS"
+          }
+        }
+      },
+      {
+        "EventId": "9164c480-6224-48e8-8143-1f2559be9a3b",
+        "EventName": "DescribeStacks",
+        "EventTime": "2026-12-01T18:54:23+00:00",
+        "EventSource": "cloudformation.amazonaws.com",
+        "Username": "emiliano-admin",
+        "Resources": [],
+        "Detail": {
+          "eventID": "9164c480-6224-48e8-8143-1f2559be9a3b",
+          "eventTime": "2026-12-01T18:54:23Z",
+          "eventSource": "cloudformation.amazonaws.com",
+          "eventName": "DescribeStacks",
+          "userIdentity": {
+            "type": "IAMUser",
+            "arn": "arn:aws:iam::810100780158:user/emiliano-admin"
+          },
+          "requestParameters": {
+            "stackName": "tile23-portal"
+          }
+        }
+      }
+    ]
+  },
+  "configuration": {
+    "Trail": {
+      "Name": "tile23-portal",
+      "S3BucketName": "tile23-portal-auditbucket-kbk6ejlvkz8g",
+      "IncludeGlobalServiceEvents": true,
+      "IsMultiRegionTrail": true,
+      "HomeRegion": "us-east-1",
+      "TrailARN": "arn:aws:cloudtrail:us-east-1:810100780158:trail/tile23-portal",
+      "LogFileValidationEnabled": true,
+      "HasCustomEventSelectors": true,
+      "HasInsightSelectors": false,
+      "IsOrganizationTrail": false,
+      "RecursiveLogging": true
+    }
+  },
+  "selectors": {
+    "TrailARN": "arn:aws:cloudtrail:us-east-1:810100780158:trail/tile23-portal",
+    "EventSelectors": [
+      {
+        "ReadWriteType": "WriteOnly",
+        "IncludeManagementEvents": true,
+        "DataResources": [],
+        "ExcludeManagementEventSources": []
+      }
+    ]
+  }
+}

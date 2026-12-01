@@ -4,11 +4,11 @@ El proyecto usa AWS Well-Architected Security como referencia técnica. La aplic
 
 | Referencia | Aplicación en el proyecto | Verificación |
 |---|---|---|
-| SEC02-BP02, credenciales temporales | Lambda, CodeBuild, CodePipeline y EventBridge asumen roles de servicio. Los scripts consumen la sesión del operador y no guardan claves. | Políticas de confianza, escaneo del repositorio y ejecución de CodeBuild. |
-| SEC03-BP01, mínimo privilegio | Lambda solo escribe en su grupo de logs. CodeBuild lee artefactos y la configuración del portal. EventBridge solo inicia el pipeline del proyecto. | Políticas por acción y recurso, AccessDenied real desde CodeBuild al bucket de auditoría. |
-| SEC04-BP01, registros | Accesos HTTP y sondas en CloudWatch Logs. CloudTrail multirregión registra cambios administrativos y valida integridad. | Logs JSON, eventos de actualización y estado del trail. |
-| SEC08-BP02, cifrado en reposo | Buckets con SSE-S3, SNS con clave KMS y SQS con cifrado administrado. | Configuración exportada y plantillas IaC. |
-| SEC09-BP02, cifrado en tránsito | Entrada HTTPS por API Gateway y políticas S3 que exigen TLS. | Respuestas HTTPS y políticas de bucket. |
+| credenciales temporales | Lambda, CodeBuild, CodePipeline y EventBridge asumen roles de servicio. Los scripts consumen la sesión del operador y no guardan claves. | Políticas de confianza, escaneo del repositorio y ejecución de CodeBuild. |
+| mínimo privilegio | Lambda solo escribe en su grupo de logs. CodeBuild lee artefactos y la configuración del portal. EventBridge solo inicia el pipeline del proyecto. | Políticas por acción y recurso, AccessDenied real desde CodeBuild al bucket de auditoría. |
+| registros | Accesos HTTP y sondas en CloudWatch Logs. CloudTrail multirregión registra cambios administrativos y valida integridad. | Logs JSON, eventos de actualización y estado del trail. |
+| cifrado en reposo | Buckets con SSE-S3, SNS con clave KMS y SQS con cifrado administrado. | Configuración exportada y plantillas IaC. |
+| cifrado en tránsito | Entrada HTTPS por API Gateway y políticas S3 que exigen TLS. | Respuestas HTTPS y políticas de bucket. |
 
 ## Roles y límites
 
@@ -31,3 +31,19 @@ La aplicación no necesita secretos comerciales ni datos personales para consult
 ## Retención y operación
 
 Los logs se retienen 14 días, SQS conserva mensajes cuatro días y los objetos actuales de auditoría 90 días. Las evidencias fechadas se exportan para revisión académica. Los buckets se retienen al retirar los stacks y se administran expresamente después de la evaluación. El entorno consume servicios facturables según uso y condiciones de la cuenta.
+
+## Fuentes
+
+Amazon Web Services. (2024, 6 de noviembre). Security Pillar — AWS Well-Architected Framework. https://docs.aws.amazon.com/wellarchitected/latest/security-pillar/welcome.html
+
+Jenkyn, J., & Wadman, L. (2023, 20 de junio). How to use trust policies with IAM roles. AWS Security Blog. https://aws.amazon.com/blogs/security/how-to-use-trust-policies-with-iam-roles/
+
+## Fragmento del permiso de registro
+
+La política WritePortalLogs limita la escritura al grupo de la aplicación. El ARN se resuelve para la cuenta y región del despliegue.
+
+```yaml
+Action: [logs:CreateLogStream, logs:PutLogEvents]
+Effect: Allow
+Resource: !Sub arn:${AWS::Partition}:logs:${AWS::Region}:${AWS::AccountId}:log-group:/aws/lambda/${AWS::StackName}:log-stream:*
+```

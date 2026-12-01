@@ -1,0 +1,219 @@
+{
+  "capturado_utc": "2026-12-01T19:02:39.443059+00:00",
+  "release": {
+    "revision": "ce31423b8521b0aa223f7aa66548fc7305d70df7",
+    "version": "v1.5.0"
+  },
+  "requests": [
+    {
+      "time_utc": "2026-12-01T19:02:38.246563+00:00",
+      "method": "GET",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/health",
+      "status": 200,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:36 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "34",
+        "Connection": "close",
+        "referrer-policy": "no-referrer",
+        "content-security-policy": "default-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'",
+        "strict-transport-security": "max-age=31536000",
+        "X-Portal-Revision": "ce31423b8521b0aa223f7aa66548fc7305d70df7",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "Apigw-Requestid": "HuD3yjQWIAMEYKA="
+      },
+      "body": {
+        "status": "ok",
+        "version": "v1.5.0"
+      }
+    },
+    {
+      "time_utc": "2026-12-01T19:02:36.441916+00:00",
+      "method": "GET",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/api/services",
+      "status": 200,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:35 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "1173",
+        "Connection": "close",
+        "x-frame-options": "DENY",
+        "referrer-policy": "no-referrer",
+        "content-security-policy": "default-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'",
+        "strict-transport-security": "max-age=31536000",
+        "x-content-type-options": "nosniff",
+        "Apigw-Requestid": "HuD3yjCsIAMEYkg="
+      },
+      "body": {
+        "services": [
+          {
+            "name": "GitHub API",
+            "description": "Repositorio y automatización CI/CD del proyecto.",
+            "url": "https://api.github.com",
+            "status": "Operativo",
+            "http_code": 200,
+            "latency_ms": 44,
+            "checked_at": "2026-12-01T19:02:34+00:00",
+            "detail": "Respuesta HTTP 200"
+          },
+          {
+            "name": "PyPI",
+            "description": "Registro desde donde se obtienen dependencias Python.",
+            "url": "https://pypi.org/pypi/fastapi/json",
+            "status": "Operativo",
+            "http_code": 200,
+            "latency_ms": 94,
+            "checked_at": "2026-12-01T19:02:34+00:00",
+            "detail": "Respuesta HTTP 200"
+          },
+          {
+            "name": "Python.org",
+            "description": "Sitio oficial del lenguaje utilizado por la aplicación.",
+            "url": "https://www.python.org/",
+            "status": "Operativo",
+            "http_code": 200,
+            "latency_ms": 87,
+            "checked_at": "2026-12-01T19:02:34+00:00",
+            "detail": "Respuesta HTTP 200"
+          },
+          {
+            "name": "AWS",
+            "description": "Proveedor Cloud donde se ejecuta la aplicación serverless.",
+            "url": "https://aws.amazon.com/",
+            "status": "Operativo",
+            "http_code": 200,
+            "latency_ms": 113,
+            "checked_at": "2026-12-01T19:02:34+00:00",
+            "detail": "Respuesta HTTP 200"
+          }
+        ],
+        "version": "v1.5.0",
+        "environment": "evaluacion",
+        "summary": {
+          "operational": 4,
+          "total": 4
+        },
+        "method": "HTTP GET en tiempo real al consultar el endpoint",
+        "timeout_seconds": 3
+      }
+    },
+    {
+      "time_utc": "2026-12-01T19:02:39.003827+00:00",
+      "method": "GET",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/",
+      "status": 200,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:37 GMT",
+        "Content-Type": "text/html; charset=utf-8",
+        "Content-Length": "5978",
+        "Connection": "close",
+        "strict-transport-security": "max-age=31536000",
+        "x-content-type-options": "nosniff",
+        "x-frame-options": "DENY",
+        "referrer-policy": "no-referrer",
+        "content-security-policy": "default-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'none'",
+        "Apigw-Requestid": "HuD3yjNaoAMEMIg="
+      },
+      "body": "<!doctype html>\n<html lang=\"es\">\n<head>\n  <meta charset=\"utf-8\">\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1\">\n  <title>Portal de Monitoreo de Servicios TI</title>\n  <link rel"
+    },
+    {
+      "time_utc": "2026-12-01T19:02:36.959379+00:00",
+      "method": "GET",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/docs",
+      "status": 404,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:35 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "23",
+        "Connection": "close",
+        "apigw-requestid": "HuD35gOToAMEYVw="
+      },
+      "body": {
+        "message": "Not Found"
+      }
+    },
+    {
+      "time_utc": "2026-12-01T19:02:37.476222+00:00",
+      "method": "GET",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/openapi.json",
+      "status": 404,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:36 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "23",
+        "Connection": "close",
+        "apigw-requestid": "HuD3-j3goAMEYWQ="
+      },
+      "body": {
+        "message": "Not Found"
+      }
+    },
+    {
+      "time_utc": "2026-12-01T19:02:37.985273+00:00",
+      "method": "GET",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/redoc",
+      "status": 404,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:36 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "23",
+        "Connection": "close",
+        "apigw-requestid": "HuD4DjtRoAMEYEg="
+      },
+      "body": {
+        "message": "Not Found"
+      }
+    },
+    {
+      "time_utc": "2026-12-01T19:02:38.500962+00:00",
+      "method": "POST",
+      "url": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com/health",
+      "status": 404,
+      "headers": {
+        "Date": "Tue, 01 Dec 2026 19:02:37 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "23",
+        "Connection": "close",
+        "apigw-requestid": "HuD4IjAiIAMENNA="
+      },
+      "body": {
+        "message": "Not Found"
+      }
+    },
+    {
+      "time_utc": "2026-12-01T19:02:39.185548+00:00",
+      "method": "GET",
+      "url": "https://tile23-portal-artefactos-bucket-jkapmppxxdsp.s3.us-east-1.amazonaws.com/",
+      "status": 403,
+      "headers": {
+        "x-amz-bucket-region": "us-east-1",
+        "Server": "AmazonS3",
+        "x-amz-request-id": "5RFAWZC1S67HQDQ1",
+        "x-amz-id-2": "dPbWsFjg4eY3urKsHhmWDQ1vvpKCoWfr/vEz8zYeiDH0XmAVVnbvOwn/K2yh3CRpIbWbX70h8h4=",
+        "Content-Type": "application/xml",
+        "Transfer-Encoding": "chunked",
+        "Date": "Tue, 01 Dec 2026 19:02:37 GMT",
+        "Connection": "close"
+      },
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>5RFAWZC1S67HQDQ1</RequestId><HostId>dPbWsFjg4eY3urKsHhmWDQ1vvpKCoWfr/vEz8zYeiDH0XmAVVn"
+    },
+    {
+      "time_utc": "2026-12-01T19:02:39.442401+00:00",
+      "method": "GET",
+      "url": "https://tile23-portal-auditbucket-kbk6ejlvkz8g.s3.us-east-1.amazonaws.com/",
+      "status": 403,
+      "headers": {
+        "x-amz-bucket-region": "us-east-1",
+        "Server": "AmazonS3",
+        "x-amz-request-id": "JFR6QQD3NX0ZGYRN",
+        "x-amz-id-2": "FImceFddNDqH7/EYOQndYlz3wN2EjLxol7wrYNdInSeh22hw206ntQf82i0Gnd+MqI/sj3e2L4E=",
+        "Content-Type": "application/xml",
+        "Transfer-Encoding": "chunked",
+        "Date": "Tue, 01 Dec 2026 19:02:37 GMT",
+        "Connection": "close"
+      },
+      "body": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<Error><Code>AccessDenied</Code><Message>Access Denied</Message><RequestId>JFR6QQD3NX0ZGYRN</RequestId><HostId>FImceFddNDqH7/EYOQndYlz3wN2EjLxol7wrYNdInSeh22hw20"
+    }
+  ]
+}

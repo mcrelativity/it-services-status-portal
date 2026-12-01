@@ -1,0 +1,297 @@
+{
+  "change": {
+    "ChangeSetName": "sumativa4-s17-20261201",
+    "ChangeSetId": "arn:aws:cloudformation:us-east-1:810100780158:changeSet/sumativa4-s17-20261201/abd9ecb3-f3d1-4ee0-8f2f-21d995b2b9d6",
+    "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+    "StackName": "tile23-portal",
+    "Description": "Sumativa S17, revision ce31423b8521b0aa223f7aa66548fc7305d70df7: controles de aplicacion y confianza AWS",
+    "Parameters": [
+      {
+        "ParameterKey": "ArtifactBucket",
+        "ParameterValue": "tile23-portal-artefactos-bucket-jkapmppxxdsp"
+      },
+      {
+        "ParameterKey": "DeployedAt",
+        "ParameterValue": "2026-12-01T18:58:53.304Z"
+      },
+      {
+        "ParameterKey": "Revision",
+        "ParameterValue": "ce31423b8521b0aa223f7aa66548fc7305d70df7"
+      },
+      {
+        "ParameterKey": "CodeKey",
+        "ParameterValue": "lambda/ce31423b8521b0aa223f7aa66548fc7305d70df7.zip"
+      },
+      {
+        "ParameterKey": "CodeVersion",
+        "ParameterValue": "61rWM6j26j90La_2X7qxbGhoWkcJMGZv"
+      },
+      {
+        "ParameterKey": "Release",
+        "ParameterValue": "v1.5.0"
+      }
+    ],
+    "CreationTime": "2026-12-01T18:59:06.293000+00:00",
+    "ExecutionStatus": "AVAILABLE",
+    "Status": "CREATE_COMPLETE",
+    "NotificationARNs": [],
+    "RollbackConfiguration": {},
+    "Capabilities": [
+      "CAPABILITY_IAM"
+    ],
+    "Tags": [
+      {
+        "Key": "Project",
+        "Value": "TILE23-Evaluacion4"
+      }
+    ],
+    "Changes": [
+      {
+        "Type": "Resource",
+        "ResourceChange": {
+          "Action": "Modify",
+          "LogicalResourceId": "Dashboard",
+          "PhysicalResourceId": "tile23-portal",
+          "ResourceType": "AWS::CloudWatch::Dashboard",
+          "Replacement": "False",
+          "Scope": [
+            "Properties"
+          ],
+          "Details": [
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "DashboardBody",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "DirectModification"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Resource",
+        "ResourceChange": {
+          "Action": "Modify",
+          "LogicalResourceId": "Integration",
+          "PhysicalResourceId": "49xt5gu",
+          "ResourceType": "AWS::ApiGatewayV2::Integration",
+          "Replacement": "False",
+          "Scope": [
+            "Properties"
+          ],
+          "Details": [
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "IntegrationUri",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Dynamic",
+              "ChangeSource": "ResourceAttribute",
+              "CausingEntity": "Portal.Arn"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Resource",
+        "ResourceChange": {
+          "PolicyAction": "ReplaceAndDelete",
+          "Action": "Modify",
+          "LogicalResourceId": "InvokeScheduledProbe",
+          "PhysicalResourceId": "tile23-portal-InvokeScheduledProbe-qZAMW7S5pGGQ",
+          "ResourceType": "AWS::Lambda::Permission",
+          "Replacement": "True",
+          "Scope": [
+            "Properties"
+          ],
+          "Details": [
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "SourceArn",
+                "RequiresRecreation": "Always"
+              },
+              "Evaluation": "Dynamic",
+              "ChangeSource": "ResourceAttribute",
+              "CausingEntity": "ScheduledProbe.Arn"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "SourceAccount",
+                "RequiresRecreation": "Always"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "DirectModification"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Resource",
+        "ResourceChange": {
+          "Action": "Modify",
+          "LogicalResourceId": "Portal",
+          "PhysicalResourceId": "tile23-portal",
+          "ResourceType": "AWS::Lambda::Function",
+          "Replacement": "False",
+          "Scope": [
+            "Properties"
+          ],
+          "Details": [
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Code",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "ParameterReference",
+              "CausingEntity": "CodeVersion"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Code",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Dynamic",
+              "ChangeSource": "DirectModification"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Environment",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Dynamic",
+              "ChangeSource": "DirectModification"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Code",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "ParameterReference",
+              "CausingEntity": "CodeKey"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Environment",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "ParameterReference",
+              "CausingEntity": "Release"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Environment",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "ParameterReference",
+              "CausingEntity": "DeployedAt"
+            },
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Environment",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "ParameterReference",
+              "CausingEntity": "Revision"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Resource",
+        "ResourceChange": {
+          "Action": "Modify",
+          "LogicalResourceId": "QueuePolicy",
+          "PhysicalResourceId": "tile23-portal-QueuePolicy-YLulfpkhuUil",
+          "ResourceType": "AWS::SQS::QueuePolicy",
+          "Replacement": "False",
+          "Scope": [
+            "Properties"
+          ],
+          "Details": [
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "PolicyDocument",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Static",
+              "ChangeSource": "DirectModification"
+            }
+          ]
+        }
+      },
+      {
+        "Type": "Resource",
+        "ResourceChange": {
+          "Action": "Modify",
+          "LogicalResourceId": "ScheduledProbe",
+          "PhysicalResourceId": "tile23-portal-probe",
+          "ResourceType": "AWS::Events::Rule",
+          "Replacement": "False",
+          "Scope": [
+            "Properties"
+          ],
+          "Details": [
+            {
+              "Target": {
+                "Attribute": "Properties",
+                "Name": "Targets",
+                "RequiresRecreation": "Never"
+              },
+              "Evaluation": "Dynamic",
+              "ChangeSource": "ResourceAttribute",
+              "CausingEntity": "Portal.Arn"
+            }
+          ]
+        }
+      }
+    ],
+    "IncludeNestedStacks": false,
+    "DeploymentConfig": {
+      "Mode": "STANDARD",
+      "DisableRollback": false
+    }
+  },
+  "validation_events": {
+    "OperationEvents": [
+      {
+        "EventId": "85333066-7016-4aa3-8950-f0e7c8540bf3",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "OperationId": "abd9ecb3-f3d1-4ee0-8f2f-21d995b2b9d6",
+        "OperationType": "CREATE_CHANGESET",
+        "OperationStatus": "SUCCEEDED",
+        "EventType": "STACK_EVENT",
+        "Timestamp": "2026-12-01T18:59:15.035000+00:00",
+        "StartTime": "2026-12-01T18:59:06.309000+00:00",
+        "EndTime": "2026-12-01T18:59:15.035000+00:00"
+      },
+      {
+        "EventId": "7bed8a21-504b-47f1-8c7e-00f271d43704",
+        "StackId": "arn:aws:cloudformation:us-east-1:810100780158:stack/tile23-portal/07929c20-e1f2-11f1-b7fc-12ffceac13cb",
+        "OperationId": "abd9ecb3-f3d1-4ee0-8f2f-21d995b2b9d6",
+        "OperationType": "CREATE_CHANGESET",
+        "OperationStatus": "IN_PROGRESS",
+        "EventType": "STACK_EVENT",
+        "Timestamp": "2026-12-01T18:59:06.309000+00:00",
+        "StartTime": "2026-12-01T18:59:06.309000+00:00"
+      }
+    ]
+  }
+}

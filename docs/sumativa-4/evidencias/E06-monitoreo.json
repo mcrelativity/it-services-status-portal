@@ -1,0 +1,438 @@
+{
+  "capturado_utc": "2026-12-01T19:05:15.323486+00:00",
+  "samples": {
+    "cloudwatch.DescribeAlarms": {
+      "MetricAlarms": [
+        {
+          "AlarmName": "tile23-portal-dependency",
+          "AlarmArn": "arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-dependency",
+          "AlarmDescription": "Al menos tres resultados no disponibles en cinco minutos.",
+          "AlarmConfigurationUpdatedTimestamp": "2026-11-16T19:15:32.696000+00:00",
+          "ActionsEnabled": true,
+          "OKActions": [],
+          "AlarmActions": [
+            "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes"
+          ],
+          "InsufficientDataActions": [],
+          "StateValue": "OK",
+          "StateReason": "Threshold Crossed: 1 datapoint [0.0 (16/11/26 20:16:00)] was not greater than or equal to the threshold (3.0).",
+          "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-11-16T20:21:18.470+0000\",\"startDate\":\"2026-11-16T20:16:00.000+0000\",\"statistic\":\"Sum\",\"period\":300,\"recentDatapoints\":[0.0],\"threshold\":3.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-11-16T20:16:00.000+0000\",\"sampleCount\":8.0,\"value\":0.0}]}",
+          "StateUpdatedTimestamp": "2026-11-16T20:21:18.473000+00:00",
+          "MetricName": "DependencyFailures",
+          "Namespace": "PortalTI/tile23-portal",
+          "Statistic": "Sum",
+          "Dimensions": [],
+          "Period": 300,
+          "EvaluationPeriods": 1,
+          "Threshold": 3,
+          "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+          "TreatMissingData": "notBreaching",
+          "StateTransitionedTimestamp": "2026-11-16T20:21:18.473000+00:00"
+        },
+        {
+          "AlarmName": "tile23-portal-http-4xx",
+          "AlarmArn": "arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-4xx",
+          "AlarmDescription": "Tres errores HTTP de cliente en un minuto.",
+          "AlarmConfigurationUpdatedTimestamp": "2026-11-16T19:15:32.542000+00:00",
+          "ActionsEnabled": true,
+          "OKActions": [],
+          "AlarmActions": [
+            "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes"
+          ],
+          "InsufficientDataActions": [],
+          "StateValue": "OK",
+          "StateReason": "Threshold Crossed: 1 datapoint [0.0 (16/11/26 19:23:00)] was not greater than or equal to the threshold (3.0).",
+          "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-11-16T19:24:37.937+0000\",\"startDate\":\"2026-11-16T19:23:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[0.0],\"threshold\":3.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-11-16T19:23:00.000+0000\",\"sampleCount\":1.0,\"value\":0.0}]}",
+          "StateUpdatedTimestamp": "2026-11-16T19:24:37.938000+00:00",
+          "MetricName": "4xx",
+          "Namespace": "AWS/ApiGateway",
+          "Statistic": "Sum",
+          "Dimensions": [
+            {
+              "Name": "ApiId",
+              "Value": "ha4ykpn74a"
+            }
+          ],
+          "Period": 60,
+          "EvaluationPeriods": 1,
+          "Threshold": 3,
+          "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+          "TreatMissingData": "notBreaching",
+          "StateTransitionedTimestamp": "2026-11-16T19:24:37.938000+00:00"
+        },
+        {
+          "AlarmName": "tile23-portal-http-5xx",
+          "AlarmArn": "arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-5xx",
+          "AlarmDescription": "Un error HTTP de servidor en un minuto.",
+          "AlarmConfigurationUpdatedTimestamp": "2026-11-16T19:15:32.445000+00:00",
+          "ActionsEnabled": true,
+          "OKActions": [],
+          "AlarmActions": [
+            "arn:aws:sns:us-east-1:810100780158:tile23-portal-incidentes"
+          ],
+          "InsufficientDataActions": [],
+          "StateValue": "OK",
+          "StateReason": "Threshold Crossed: 1 datapoint [0.0 (16/11/26 20:18:00)] was not greater than or equal to the threshold (1.0).",
+          "StateReasonData": "{\"version\":\"1.0\",\"queryDate\":\"2026-11-16T20:19:56.838+0000\",\"startDate\":\"2026-11-16T20:18:00.000+0000\",\"statistic\":\"Sum\",\"period\":60,\"recentDatapoints\":[0.0],\"threshold\":1.0,\"evaluatedDatapoints\":[{\"timestamp\":\"2026-11-16T20:18:00.000+0000\",\"sampleCount\":1.0,\"value\":0.0}]}",
+          "StateUpdatedTimestamp": "2026-11-16T20:19:56.839000+00:00",
+          "MetricName": "5xx",
+          "Namespace": "AWS/ApiGateway",
+          "Statistic": "Sum",
+          "Dimensions": [
+            {
+              "Name": "ApiId",
+              "Value": "ha4ykpn74a"
+            }
+          ],
+          "Period": 60,
+          "EvaluationPeriods": 1,
+          "Threshold": 1,
+          "ComparisonOperator": "GreaterThanOrEqualToThreshold",
+          "TreatMissingData": "notBreaching",
+          "StateTransitionedTimestamp": "2026-11-16T20:19:56.839000+00:00"
+        }
+      ],
+      "CompositeAlarms": [],
+      "LogAlarms": []
+    },
+    "cloudwatch.DescribeAlarmHistory": {
+      "AlarmHistoryItems": []
+    },
+    "logs.FilterLogEvents./aws/lambda/tile23-portal": {
+      "events": [
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150072014,
+          "message": "{\"time\":\"2026-12-01T18:34:32.014Z\",\"type\":\"platform.start\",\"record\":{\"requestId\":\"5c6a6754-753a-40a6-8463-6d98dc176678\",\"functionArn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\",\"version\":\"$LATEST\"}}",
+          "ingestionTime": 1796150081034,
+          "eventId": "40055485094306643484825087498835746409817720567245242368"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150072128,
+          "message": "{\"timestamp\": \"2026-12-01T18:34:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=GitHub API code=200 latency_ms=45 checked_at=2026-12-01T18:34:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5c6a6754-753a-40a6-8463-6d98dc176678\"}\n",
+          "ingestionTime": 1796150081034,
+          "eventId": "40055485096848928437457578536970818292899633778927009793"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150072129,
+          "message": "{\"timestamp\": \"2026-12-01T18:34:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=PyPI code=200 latency_ms=61 checked_at=2026-12-01T18:34:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5c6a6754-753a-40a6-8463-6d98dc176678\"}\n",
+          "ingestionTime": 1796150081034,
+          "eventId": "40055485096871229182656109160112354011172282140432990210"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150072129,
+          "message": "{\"timestamp\": \"2026-12-01T18:34:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=Python.org code=200 latency_ms=90 checked_at=2026-12-01T18:34:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5c6a6754-753a-40a6-8463-6d98dc176678\"}\n",
+          "ingestionTime": 1796150081034,
+          "eventId": "40055485096871229182656109160112354011172282140432990211"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150072129,
+          "message": "{\"timestamp\": \"2026-12-01T18:34:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=AWS code=200 latency_ms=107 checked_at=2026-12-01T18:34:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5c6a6754-753a-40a6-8463-6d98dc176678\"}\n",
+          "ingestionTime": 1796150081034,
+          "eventId": "40055485096871229182656109160112354011172282140432990212"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150072131,
+          "message": "{\"time\":\"2026-12-01T18:34:32.131Z\",\"type\":\"platform.report\",\"record\":{\"requestId\":\"5c6a6754-753a-40a6-8463-6d98dc176678\",\"metrics\":{\"durationMs\":115.443,\"billedDurationMs\":116,\"memorySizeMB\":256,\"maxMemoryUsedMB\":91},\"status\":\"success\"}}",
+          "ingestionTime": 1796150081034,
+          "eventId": "40055485096915830673053170406395425447717578863444951045"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150372021,
+          "message": "{\"time\":\"2026-12-01T18:39:32.021Z\",\"type\":\"platform.start\",\"record\":{\"requestId\":\"82a51f61-c50f-4c2b-a97a-13332ef9aa22\",\"functionArn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\",\"version\":\"$LATEST\"}}",
+          "ingestionTime": 1796150381037,
+          "eventId": "40055491784686308260401744684223603643927322135399301120"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150372156,
+          "message": "{\"timestamp\": \"2026-12-01T18:39:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=GitHub API code=200 latency_ms=79 checked_at=2026-12-01T18:39:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"82a51f61-c50f-4c2b-a97a-13332ef9aa22\"}\n",
+          "ingestionTime": 1796150381037,
+          "eventId": "40055491787696908862203378808330925610734850938706657281"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150372156,
+          "message": "{\"timestamp\": \"2026-12-01T18:39:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=PyPI code=200 latency_ms=98 checked_at=2026-12-01T18:39:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"82a51f61-c50f-4c2b-a97a-13332ef9aa22\"}\n",
+          "ingestionTime": 1796150381037,
+          "eventId": "40055491787696908862203378808330925610734850938706657282"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150372156,
+          "message": "{\"timestamp\": \"2026-12-01T18:39:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=Python.org code=200 latency_ms=98 checked_at=2026-12-01T18:39:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"82a51f61-c50f-4c2b-a97a-13332ef9aa22\"}\n",
+          "ingestionTime": 1796150381037,
+          "eventId": "40055491787696908862203378808330925610734850938706657283"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150372156,
+          "message": "{\"timestamp\": \"2026-12-01T18:39:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=AWS code=200 latency_ms=133 checked_at=2026-12-01T18:39:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"82a51f61-c50f-4c2b-a97a-13332ef9aa22\"}\n",
+          "ingestionTime": 1796150381037,
+          "eventId": "40055491787696908862203378808330925610734850938706657284"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150372159,
+          "message": "{\"time\":\"2026-12-01T18:39:32.159Z\",\"type\":\"platform.report\",\"record\":{\"requestId\":\"82a51f61-c50f-4c2b-a97a-13332ef9aa22\",\"metrics\":{\"durationMs\":136.73,\"billedDurationMs\":137,\"memorySizeMB\":256,\"maxMemoryUsedMB\":91},\"status\":\"success\"}}",
+          "ingestionTime": 1796150381037,
+          "eventId": "40055491787763811097798970677755532765552796023224598533"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150672100,
+          "message": "{\"time\":\"2026-12-01T18:44:32.100Z\",\"type\":\"platform.start\",\"record\":{\"requestId\":\"4957f2d2-a58e-40cc-941c-7d7f17537c2e\",\"functionArn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\",\"version\":\"$LATEST\"}}",
+          "ingestionTime": 1796150681120,
+          "eventId": "40055498476671626690272606735898373314428055692560957440"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150672236,
+          "message": "{\"timestamp\": \"2026-12-01T18:44:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=GitHub API code=200 latency_ms=79 checked_at=2026-12-01T18:44:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"4957f2d2-a58e-40cc-941c-7d7f17537c2e\"}\n",
+          "ingestionTime": 1796150681120,
+          "eventId": "40055498479704528037272771483147230999508232857374294017"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150672236,
+          "message": "{\"timestamp\": \"2026-12-01T18:44:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=PyPI code=200 latency_ms=79 checked_at=2026-12-01T18:44:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"4957f2d2-a58e-40cc-941c-7d7f17537c2e\"}\n",
+          "ingestionTime": 1796150681120,
+          "eventId": "40055498479704528037272771483147230999508232857374294018"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150672237,
+          "message": "{\"timestamp\": \"2026-12-01T18:44:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=Python.org code=200 latency_ms=79 checked_at=2026-12-01T18:44:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"4957f2d2-a58e-40cc-941c-7d7f17537c2e\"}\n",
+          "ingestionTime": 1796150681120,
+          "eventId": "40055498479726828782471302106288766717780881218880274435"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150672237,
+          "message": "{\"timestamp\": \"2026-12-01T18:44:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=AWS code=200 latency_ms=116 checked_at=2026-12-01T18:44:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"4957f2d2-a58e-40cc-941c-7d7f17537c2e\"}\n",
+          "ingestionTime": 1796150681120,
+          "eventId": "40055498479726828782471302106288766717780881218880274436"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150672238,
+          "message": "{\"time\":\"2026-12-01T18:44:32.238Z\",\"type\":\"platform.report\",\"record\":{\"requestId\":\"4957f2d2-a58e-40cc-941c-7d7f17537c2e\",\"metrics\":{\"durationMs\":138.095,\"billedDurationMs\":139,\"memorySizeMB\":256,\"maxMemoryUsedMB\":91},\"status\":\"success\"}}",
+          "ingestionTime": 1796150681120,
+          "eventId": "40055498479749129527669832729430302436053529580386254853"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150972141,
+          "message": "{\"time\":\"2026-12-01T18:49:32.141Z\",\"type\":\"platform.start\",\"record\":{\"requestId\":\"5abbde04-bb10-4c07-bd5f-d7c7fa219ce3\",\"functionArn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\",\"version\":\"$LATEST\"}}",
+          "ingestionTime": 1796150981162,
+          "eventId": "40055505167809516802599305108145502910378013868438126592"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150972298,
+          "message": "{\"timestamp\": \"2026-12-01T18:49:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=GitHub API code=200 latency_ms=82 checked_at=2026-12-01T18:49:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5abbde04-bb10-4c07-bd5f-d7c7fa219ce3\"}\n",
+          "ingestionTime": 1796150981162,
+          "eventId": "40055505171310733798768612941366610679183806624877051905"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150972298,
+          "message": "{\"timestamp\": \"2026-12-01T18:49:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=PyPI code=200 latency_ms=100 checked_at=2026-12-01T18:49:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5abbde04-bb10-4c07-bd5f-d7c7fa219ce3\"}\n",
+          "ingestionTime": 1796150981162,
+          "eventId": "40055505171310733798768612941366610679183806624877051906"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150972298,
+          "message": "{\"timestamp\": \"2026-12-01T18:49:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=Python.org code=200 latency_ms=95 checked_at=2026-12-01T18:49:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5abbde04-bb10-4c07-bd5f-d7c7fa219ce3\"}\n",
+          "ingestionTime": 1796150981162,
+          "eventId": "40055505171310733798768612941366610679183806624877051907"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150972298,
+          "message": "{\"timestamp\": \"2026-12-01T18:49:32Z\", \"level\": \"INFO\", \"message\": \"service_check available target=AWS code=200 latency_ms=137 checked_at=2026-12-01T18:49:32+00:00\", \"logger\": \"app.main\", \"requestId\": \"5abbde04-bb10-4c07-bd5f-d7c7fa219ce3\"}\n",
+          "ingestionTime": 1796150981162,
+          "eventId": "40055505171310733798768612941366610679183806624877051908"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796150972300,
+          "message": "{\"time\":\"2026-12-01T18:49:32.300Z\",\"type\":\"platform.report\",\"record\":{\"requestId\":\"5abbde04-bb10-4c07-bd5f-d7c7fa219ce3\",\"metrics\":{\"durationMs\":159.201,\"billedDurationMs\":160,\"memorySizeMB\":256,\"maxMemoryUsedMB\":91},\"status\":\"success\"}}",
+          "ingestionTime": 1796150981162,
+          "eventId": "40055505171355335289165674187649682115729103347889012741"
+        },
+        {
+          "logStreamName": "2026/12/01/[$LATEST]1720222769c64860aa59f9d719b9e6cb",
+          "timestamp": 1796151272236,
+          "message": "{\"time\":\"2026-12-01T18:54:32.236Z\",\"type\":\"platform.start\",\"record\":{\"requestId\":\"0f512a78-74e7-4c1f-b64b-9157eeb33a95\",\"functionArn\":\"arn:aws:lambda:us-east-1:810100780158:function:tile23-portal\",\"version\":\"$LATEST\"}}",
+          "ingestionTime": 1796151281253,
+          "eventId": "40055511860151647155646657130094568987087076543706628096"
+        }
+      ],
+      "searchedLogStreams": [],
+      "nextToken": "Bxkq6kVGFtq2y_MoigeqscPOdhXVbhiVtLoAmXb5jCoCHNYbXxGourw7ZyrsbmYQEOBQ7INO6g2JZ4GVw4Tst55dt1OLCHCasUcYrKKdV02j7YGjS7k5Ry9kZaSR5k8dpy7ZN2UMGktxEkYesm60dVeEXI2qbsuOu2v_WABZiJZUuX_t0cNEKb1dpt1qMTNATlV2chw0hgl2LVz8kQpfnvrKbqjxrAmDwzQ7y-cV4pon6T0iORRCi7kgUTvGnVdZdpcYNN6hEqENu1ZyAMXZIV4Xme3tVMLBecFmfE6ZsgqDD1VktwfM3TuvFJgDtGdLbLbIZm_rUMemZf6Uq8s4HsbSvsFWKGYMhFYf6vjVvXY"
+    },
+    "logs.FilterLogEvents./aws/apigateway/tile23-portal": {
+      "events": [
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-00",
+          "timestamp": 1796151616311,
+          "message": "{\"requestId\":\"HuDiIgQ8oAMESMQ=\",\"route\":\"GET /\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"2662\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151657520,
+          "eventId": "40055519533280551340070815008875313073029556742651772928"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-00",
+          "timestamp": 1796151619179,
+          "message": "{\"requestId\":\"HuDikjMRIAMESRQ=\",\"route\":\"GET /static/{proxy+}\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"134\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151659203,
+          "eventId": "40055519597239088569456642180834523156897875575042080768"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151739724,
+          "message": "{\"requestId\":\"HuD1ag1SIAMEJLg=\",\"route\":\"GET /health\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"44\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151779194,
+          "eventId": "40055522285482418526330608922317842323844860522968645632"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151739787,
+          "message": "{\"requestId\":\"HuD1ag2gIAMEckw=\",\"route\":\"GET /api/services\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"141\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151779797,
+          "eventId": "40055522286887365473838038180963707831130567676555689984"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151739944,
+          "message": "{\"requestId\":\"HuD1cgh9oAMEJyA=\",\"route\":\"GET /\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"161\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151772540,
+          "eventId": "40055522290388582470007346005411575766281513958365724672"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151740121,
+          "message": "{\"requestId\":\"HuD1eiK2oAMEJ4Q=\",\"route\":\"GET /static/{proxy+}\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"27\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151794177,
+          "eventId": "40055522294335814370147266327621134901422271988657881088"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151754954,
+          "message": "{\"requestId\":\"HuD3yjQWIAMEYKA=\",\"route\":\"GET /health\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"1943\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151788830,
+          "eventId": "40055522625122767899951999379556185984979310872384110592"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151754954,
+          "message": "{\"requestId\":\"HuD3yjCsIAMEYkg=\",\"route\":\"GET /api/services\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"152\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151789813,
+          "eventId": "40055522625122767899951999380744683508799488484517740544"
+        },
+        {
+          "logStreamName": "ha4ykpn74a_.default-2026-12-01-19-02",
+          "timestamp": 1796151754956,
+          "message": "{\"requestId\":\"HuD3yjNaoAMEMIg=\",\"route\":\"GET /\",\"method\":\"GET\",\"status\":\"200\",\"responseLatency\":\"2670\",\"integrationError\":\"-\"}",
+          "ingestionTime": 1796151794055,
+          "eventId": "40055522625167369390349060632155608884198850706517852160"
+        }
+      ],
+      "searchedLogStreams": [],
+      "nextToken": "Bxkq6kVGFtq2y_MoigeqscPOdhXVbhiVtLoAmXb5jCpZfsh55oovbGPx6cw3hNRu_oGQEOoqWadjxQzXQXJmNrSIDMcsWxWkgYq0imDxYHXANLW5mNhg1XBW8EH45VQSRkf-2PTa_erxsZJi1eAiDKMKN6nt5Kf8RqwDKHXg6385lKQZ0tEp7CFjz5-dGh4rXEBEKvJ8wbQRKXraZlOGz4IfFV4fXes79r7F66H9rQyQ4tFP6Ycy6-qLyEu1x3Ib2betQvz7NyfrdKwEdLYQ1fDNLbr3IKleVvD_LPR0ASSvNhUrlm7Ju7kdRDkvGdpiVdFAwOI9Wib2H1Ql2f57SS0FkozuwarTl9P5LQ6ZZp8"
+    },
+    "cloudwatch.GetDashboard": {
+      "DashboardArn": "arn:aws:cloudwatch::810100780158:dashboard/tile23-portal",
+      "DashboardBody": "{\"widgets\":[{\"type\":\"metric\",\"x\":0,\"y\":0,\"width\":12,\"height\":6,\"properties\":{\"region\":\"us-east-1\",\"title\":\"API HTTPS · volumen y errores\",\"stat\":\"Sum\",\"period\":60,\"metrics\":[[\"AWS/ApiGateway\",\"Count\",\"ApiId\",\"ha4ykpn74a\"],[\".\",\"4xx\",\".\",\".\"],[\".\",\"5xx\",\".\",\".\"]]}},{\"type\":\"metric\",\"x\":12,\"y\":0,\"width\":12,\"height\":6,\"properties\":{\"region\":\"us-east-1\",\"title\":\"Latencia de API y Lambda p95\",\"stat\":\"p95\",\"period\":60,\"metrics\":[[\"AWS/ApiGateway\",\"Latency\",\"ApiId\",\"ha4ykpn74a\"],[\"AWS/Lambda\",\"Duration\",\"FunctionName\",\"tile23-portal\"]]}},{\"type\":\"metric\",\"x\":0,\"y\":6,\"width\":12,\"height\":6,\"properties\":{\"region\":\"us-east-1\",\"title\":\"Ejecuciones y fallos Lambda\",\"stat\":\"Sum\",\"period\":60,\"metrics\":[[\"AWS/Lambda\",\"Invocations\",\"FunctionName\",\"tile23-portal\"],[\".\",\"Errors\",\".\",\".\"],[\".\",\"Throttles\",\".\",\".\"]]}},{\"type\":\"metric\",\"x\":12,\"y\":6,\"width\":12,\"height\":6,\"properties\":{\"region\":\"us-east-1\",\"title\":\"Dependencias · resultados no disponibles\",\"stat\":\"Sum\",\"period\":300,\"metrics\":[[\"PortalTI/tile23-portal\",\"DependencyFailures\"]]}},{\"type\":\"alarm\",\"x\":0,\"y\":12,\"width\":24,\"height\":3,\"properties\":{\"title\":\"Alarmas del portal\",\"alarms\":[\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-4xx\",\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-http-5xx\",\"arn:aws:cloudwatch:us-east-1:810100780158:alarm:tile23-portal-dependency\"]}}]}",
+      "DashboardName": "tile23-portal"
+    },
+    "sqs.ReceiveMessage": {}
+  },
+  "metrics": {
+    "capturado_utc": "2026-12-01T19:06:17.655267+00:00",
+    "metrics": [
+      {
+        "Label": "Count",
+        "Datapoints": [
+          {
+            "Timestamp": "2026-12-01T19:00:00+00:00",
+            "Sum": 2,
+            "Unit": "None"
+          },
+          {
+            "Timestamp": "2026-12-01T19:02:00+00:00",
+            "Sum": 7,
+            "Unit": "None"
+          }
+        ]
+      },
+      {
+        "Label": "Invocations",
+        "Datapoints": [
+          {
+            "Timestamp": "2026-12-01T18:49:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T19:02:00+00:00",
+            "Sum": 7,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:54:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:24:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:59:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:29:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T19:00:00+00:00",
+            "Sum": 2,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T19:04:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:34:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:39:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          },
+          {
+            "Timestamp": "2026-12-01T18:44:00+00:00",
+            "Sum": 1,
+            "Unit": "Count"
+          }
+        ]
+      }
+    ]
+  }
+}

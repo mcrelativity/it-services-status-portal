@@ -1,0 +1,217 @@
+{
+  "capturado_utc": "2026-12-01T19:04:42.262910+00:00",
+  "pipeline": {
+    "pipelineExecution": {
+      "pipelineName": "tile23-portal-ci",
+      "pipelineVersion": 2,
+      "pipelineExecutionId": "0817cd98-b60b-4018-aa30-022b055af587",
+      "status": "Succeeded",
+      "artifactRevisions": [
+        {
+          "name": "PortalSource",
+          "revisionId": "PH3eWeVVmlzPyWTq60zAL7693.T5WWC7",
+          "revisionSummary": "Amazon S3 version id: PH3eWeVVmlzPyWTq60zAL7693.T5WWC7"
+        }
+      ],
+      "trigger": {
+        "triggerType": "CloudWatchEvent",
+        "triggerDetail": "arn:aws:events:us-east-1:810100780158:rule/tile23-portal-ci-source"
+      },
+      "executionMode": "SUPERSEDED"
+    }
+  },
+  "build": {
+    "id": "tile23-portal-ci:9ad29389-0ce8-4f78-a987-ddb05a03e8a6",
+    "arn": "arn:aws:codebuild:us-east-1:810100780158:build/tile23-portal-ci:9ad29389-0ce8-4f78-a987-ddb05a03e8a6",
+    "buildNumber": 2,
+    "startTime": "2026-12-01T19:01:35.492000+00:00",
+    "endTime": "2026-12-01T19:02:33.943000+00:00",
+    "currentPhase": "COMPLETED",
+    "buildStatus": "SUCCEEDED",
+    "sourceVersion": "arn:aws:s3:::tile23-portal-artefactos-bucket-jkapmppxxdsp/tile23-portal-ci/PortalSour/pmN5aZA.zip",
+    "resolvedSourceVersion": "PH3eWeVVmlzPyWTq60zAL7693.T5WWC7",
+    "projectName": "tile23-portal-ci",
+    "phases": [
+      {
+        "phaseType": "SUBMITTED",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:01:35.492000+00:00",
+        "endTime": "2026-12-01T19:01:35.620000+00:00",
+        "durationInSeconds": 0
+      },
+      {
+        "phaseType": "QUEUED",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:01:35.620000+00:00",
+        "endTime": "2026-12-01T19:01:36.301000+00:00",
+        "durationInSeconds": 0
+      },
+      {
+        "phaseType": "PROVISIONING",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:01:36.301000+00:00",
+        "endTime": "2026-12-01T19:01:39.694000+00:00",
+        "durationInSeconds": 3,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "DOWNLOAD_SOURCE",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:01:39.694000+00:00",
+        "endTime": "2026-12-01T19:01:42.140000+00:00",
+        "durationInSeconds": 2,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "INSTALL",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:01:42.140000+00:00",
+        "endTime": "2026-12-01T19:02:15.985000+00:00",
+        "durationInSeconds": 33,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "PRE_BUILD",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:02:15.985000+00:00",
+        "endTime": "2026-12-01T19:02:19.625000+00:00",
+        "durationInSeconds": 3,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "BUILD",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:02:19.625000+00:00",
+        "endTime": "2026-12-01T19:02:33.547000+00:00",
+        "durationInSeconds": 13,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "POST_BUILD",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:02:33.547000+00:00",
+        "endTime": "2026-12-01T19:02:33.584000+00:00",
+        "durationInSeconds": 0,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "UPLOAD_ARTIFACTS",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:02:33.584000+00:00",
+        "endTime": "2026-12-01T19:02:33.632000+00:00",
+        "durationInSeconds": 0,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "FINALIZING",
+        "phaseStatus": "SUCCEEDED",
+        "startTime": "2026-12-01T19:02:33.632000+00:00",
+        "endTime": "2026-12-01T19:02:33.943000+00:00",
+        "durationInSeconds": 0,
+        "contexts": [
+          {
+            "statusCode": "",
+            "message": ""
+          }
+        ]
+      },
+      {
+        "phaseType": "COMPLETED",
+        "startTime": "2026-12-01T19:02:33.943000+00:00"
+      }
+    ],
+    "source": {
+      "type": "CODEPIPELINE",
+      "buildspec": "buildspec.yml",
+      "insecureSsl": false
+    },
+    "secondarySources": [],
+    "secondarySourceVersions": [],
+    "artifacts": {
+      "location": ""
+    },
+    "cache": {
+      "type": "NO_CACHE"
+    },
+    "environment": {
+      "type": "LINUX_CONTAINER",
+      "image": "aws/codebuild/standard:7.0",
+      "computeType": "BUILD_GENERAL1_SMALL",
+      "environmentVariables": [
+        {
+          "name": "PORTAL_URL",
+          "value": "https://ha4ykpn74a.execute-api.us-east-1.amazonaws.com",
+          "type": "PLAINTEXT"
+        },
+        {
+          "name": "AUDIT_BUCKET",
+          "value": "tile23-portal-auditbucket-kbk6ejlvkz8g",
+          "type": "PLAINTEXT"
+        },
+        {
+          "name": "PORTAL_FUNCTION",
+          "value": "tile23-portal",
+          "type": "PLAINTEXT"
+        },
+        {
+          "name": "PORTAL_API_ID",
+          "value": "ha4ykpn74a",
+          "type": "PLAINTEXT"
+        }
+      ],
+      "privilegedMode": false,
+      "imagePullCredentialsType": "CODEBUILD"
+    },
+    "serviceRole": "arn:aws:iam::810100780158:role/tile23-portal-ci-BuildRole-KxhwdPgF5MOW",
+    "logs": {
+      "groupName": "/aws/codebuild/tile23-portal-ci",
+      "streamName": "9ad29389-0ce8-4f78-a987-ddb05a03e8a6",
+      "deepLink": "https://console.aws.amazon.com/cloudwatch/home?region=us-east-1#logsV2:log-groups/log-group/$252Faws$252Fcodebuild$252Ftile23-portal-ci/log-events/9ad29389-0ce8-4f78-a987-ddb05a03e8a6",
+      "cloudWatchLogsArn": "arn:aws:logs:us-east-1:810100780158:log-group:/aws/codebuild/tile23-portal-ci:log-stream:9ad29389-0ce8-4f78-a987-ddb05a03e8a6",
+      "cloudWatchLogs": {
+        "status": "ENABLED",
+        "groupName": "/aws/codebuild/tile23-portal-ci"
+      }
+    },
+    "timeoutInMinutes": 15,
+    "queuedTimeoutInMinutes": 480,
+    "buildComplete": true,
+    "initiator": "codepipeline/tile23-portal-ci",
+    "encryptionKey": "arn:aws:kms:us-east-1:810100780158:alias/aws/s3"
+  }
+}
